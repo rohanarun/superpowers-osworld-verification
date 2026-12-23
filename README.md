@@ -24,6 +24,11 @@
 | `vlc` | 17 | 16.72 | **98.37%** |
 | `vs_code` | 23 | 22.00 | **95.65%** |
 
+## Technical Report & Public Agent Interface
+
+- **Technical Report:** [REPORT.md](REPORT.md) — architecture overview, dual GUI + Bash action space, verification methodology, and failure analysis
+- **Public OSWorld Thin Client:** [mm_agents/superpowers_api_agent.py](mm_agents/superpowers_api_agent.py) — drop-in `OSWorld/mm_agents` client (zero proprietary prompts or API keys)
+
 ## Verifiable Proof Artifacts (No Proprietary Prompts/Code Exposed)
 
 - **Charts:** `charts/sota_leaderboard_landing_theme.png`, `charts/domain_and_progression.png`, `charts/osworld_361_mosaic.png`
