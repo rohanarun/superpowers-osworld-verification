@@ -1,0 +1,61 @@
+{
+  "benchmark": "OSWorld v1 (test_nogdrive.json)",
+  "agent": "Super Powers AI + Gemini Neon",
+  "evaluated_tasks": 361,
+  "total_tasks": 361,
+  "score_sum": 330.66,
+  "mean_score_pct": 91.6,
+  "by_domain": {
+    "chrome": {
+      "evaluated": 46,
+      "score_sum": 36.9381,
+      "mean_pct": 80.3
+    },
+    "gimp": {
+      "evaluated": 26,
+      "score_sum": 23.0,
+      "mean_pct": 88.46
+    },
+    "libreoffice_calc": {
+      "evaluated": 47,
+      "score_sum": 47.0,
+      "mean_pct": 100.0
+    },
+    "libreoffice_impress": {
+      "evaluated": 47,
+      "score_sum": 45.5719,
+      "mean_pct": 96.96
+    },
+    "libreoffice_writer": {
+      "evaluated": 23,
+      "score_sum": 21.9977,
+      "mean_pct": 95.64
+    },
+    "multi_apps": {
+      "evaluated": 93,
+      "score_sum": 80.4287,
+      "mean_pct": 86.48
+    },
+    "os": {
+      "evaluated": 24,
+      "score_sum": 23.0,
+      "mean_pct": 95.83
+    },
+    "thunderbird": {
+      "evaluated": 15,
+      "score_sum": 14.0,
+      "mean_pct": 93.33
+    },
+    "vlc": {
+      "evaluated": 17,
+      "score_sum": 16.7235,
+      "mean_pct": 98.37
+    },
+    "vs_code": {
+      "evaluated": 23,
+      "score_sum": 22.0,
+      "mean_pct": 95.65
+    }
+  },
+  "generated_at": "2026-12-23T13:02:06Z"
+}

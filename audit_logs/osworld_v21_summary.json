@@ -1,0 +1,9 @@
+{
+  "benchmark": "OSWorld 2.1 (test_v2_offline_no_internet.json)",
+  "agent": "Super Powers AI + Gemini Neon",
+  "evaluated_tasks": 18,
+  "total_tasks": 82,
+  "partial_mean_pct": 68.91,
+  "strict_accuracy_pct": 50.0,
+  "generated_at": "2026-12-23T13:02:06Z"
+}
