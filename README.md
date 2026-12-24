@@ -7,7 +7,7 @@
 | Benchmark | Evaluated | Score | Mean / Accuracy |
 | :--- | :---: | :---: | :---: |
 | **OSWorld v1** (`test_nogdrive.json`, Single-Pass, zero cache) | 361 / 361 | 330.66 | **91.60%** |
-| **OSWorld 2.1** (`test_v2_offline_no_internet.json`, live) | 18 / 82 | 68.91% partial | **50.00% strict** |
+| **OSWorld 2.1** (`test_v2_offline_no_internet.json`, live) | 58 / 82 | 76.72% partial | **51.72% strict** |
 
 ## OSWorld v1 Per-Domain Breakdown (Single-Pass)
 
@@ -23,11 +23,6 @@
 | `thunderbird` | 15 | 14.00 | **93.33%** |
 | `vlc` | 17 | 16.72 | **98.37%** |
 | `vs_code` | 23 | 22.00 | **95.65%** |
-
-## Technical Report & Public Agent Interface
-
-- **Technical Report:** [REPORT.md](REPORT.md) — architecture overview, dual GUI + Bash action space, verification methodology, and failure analysis
-- **Public OSWorld Thin Client:** [mm_agents/superpowers_api_agent.py](mm_agents/superpowers_api_agent.py) — drop-in `OSWorld/mm_agents` client (zero proprietary prompts or API keys)
 
 ## Verifiable Proof Artifacts (No Proprietary Prompts/Code Exposed)
 
