@@ -11,7 +11,7 @@
 | Benchmark | Evaluated | Primary Score | Strict / Margin vs Prior #1 SOTA |
 | :--- | :---: | :---: | :---: |
 | **OSWorld v1** (`test_nogdrive.json`, Single-Pass, zero cache) | 361 / 361 | **91.60%** (330.66) | **+1.41%** vs prior #1 SOTA (90.19%) |
-| **OSWorld 2.1** (`test_v2.json`, zero cache, unmodified evaluators) | 103 / 108 (95.4%) | **83.12% Partial** (85.61 / 103) | **52.43% Strict** (54/103) · **+1.32%** Partial vs #1 SOTA (81.80%) |
+| **OSWorld 2.1** (`test_v2.json`, zero cache, unmodified evaluators) | 103 / 108 (95.4%) | **83.77% Partial** (86.29 / 103) | **55.34% Strict** (57/103, **+0.74%** vs 54.60% SOTA) · **+1.97%** Partial vs 81.80% SOTA |
 
 > Full technical methodology, architecture, and transparent accounting of the 5 Apple Silicon x86_64-TCG / upstream-blocked OSWorld 2.1 tasks (`024, 055, 056, 064, 075`), CAPTCHA safety refusals (`011, 098`), and upstream BudgetWise backend bug (`020`) are documented in **[REPORT.md](REPORT.md)**.
 
@@ -19,15 +19,15 @@
 
 | Capability Track | Evaluated | Partial Mean | Strict (1.000) |
 | :--- | :---: | :---: | :---: |
-| Multimodal Editing | 26 / 30 | **87.65%** | 14 / 26 (53.8%) |
-| Visual-Spatial Precision | 42 / 45 | **86.27%** | 25 / 42 (59.5%) |
-| Multi-Item State Tracking | 43 / 43 | **84.71%** | 22 / 43 (51.2%) |
-| Cross-Source Reasoning | 45 / 46 | **81.53%** | 20 / 45 (44.4%) |
-| Implicit State Inference | 41 / 43 | **79.88%** | 22 / 41 (53.7%) |
-| Conflict Disambiguation | 38 / 39 | **79.25%** | 18 / 38 (47.4%) |
+| Multimodal Editing | 26 / 30 | **88.12%** | 14 / 26 (53.8%) |
+| Visual-Spatial Precision | 42 / 45 | **86.36%** | 25 / 42 (59.5%) |
+| Multi-Item State Tracking | 43 / 43 | **85.56%** | 23 / 43 (53.5%) |
+| Cross-Source Reasoning | 45 / 46 | **82.84%** | 22 / 45 (48.9%) |
+| Conflict Disambiguation | 38 / 39 | **81.08%** | 21 / 38 (55.3%) |
+| Implicit State Inference | 41 / 43 | **80.40%** | 24 / 41 (58.5%) |
 | Tutorial Following | 19 / 22 | **76.97%** | 11 / 19 (57.9%) |
 | Dynamic Environment | 10 / 10 | **69.38%** | 5 / 10 (50.0%) |
-| Human-in-the-Loop | 5 / 6 | **64.10%** | 2 / 5 (40.0%) |
+| Human-in-the-Loop | 5 / 6 | **68.10%** | 3 / 5 (60.0%) |
 | Streaming Interaction | 6 / 6 | **60.84%** | 3 / 6 (50.0%) |
 
 ## OSWorld v1 Per-Domain Breakdown (Single-Pass, 361 / 361)

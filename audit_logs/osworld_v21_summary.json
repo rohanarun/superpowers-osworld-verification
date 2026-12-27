@@ -11,16 +11,16 @@
   "evaluated_tasks": 103,
   "total_tasks": 108,
   "unevaluated_tasks": 5,
-  "partial_score_sum": 85.6096,
-  "partial_mean_pct": 83.12,
-  "strict_pass_count": 54,
-  "strict_accuracy_pct": 52.43,
+  "partial_score_sum": 86.2865,
+  "partial_mean_pct": 83.77,
+  "strict_pass_count": 57,
+  "strict_accuracy_pct": 55.34,
   "by_track": {
     "multimodal_editing": {
       "label": "Multimodal Editing",
       "evaluated": 26,
       "total": 30,
-      "partial_mean_pct": 87.65,
+      "partial_mean_pct": 88.12,
       "strict_pass_count": 14,
       "strict_accuracy_pct": 53.85,
       "unevaluated_tasks": [
@@ -34,7 +34,7 @@
       "label": "Visual-Spatial Precision",
       "evaluated": 42,
       "total": 45,
-      "partial_mean_pct": 86.27,
+      "partial_mean_pct": 86.36,
       "strict_pass_count": 25,
       "strict_accuracy_pct": 59.52,
       "unevaluated_tasks": [
@@ -47,18 +47,18 @@
       "label": "Multi-Item State Tracking",
       "evaluated": 43,
       "total": 43,
-      "partial_mean_pct": 84.71,
-      "strict_pass_count": 22,
-      "strict_accuracy_pct": 51.16,
+      "partial_mean_pct": 85.56,
+      "strict_pass_count": 23,
+      "strict_accuracy_pct": 53.49,
       "unevaluated_tasks": []
     },
     "cross_source_reasoning": {
       "label": "Cross-Source Reasoning",
       "evaluated": 45,
       "total": 46,
-      "partial_mean_pct": 81.53,
-      "strict_pass_count": 20,
-      "strict_accuracy_pct": 44.44,
+      "partial_mean_pct": 82.84,
+      "strict_pass_count": 22,
+      "strict_accuracy_pct": 48.89,
       "unevaluated_tasks": [
         "024"
       ]
@@ -67,9 +67,9 @@
       "label": "Implicit State Inference",
       "evaluated": 41,
       "total": 43,
-      "partial_mean_pct": 79.88,
-      "strict_pass_count": 22,
-      "strict_accuracy_pct": 53.66,
+      "partial_mean_pct": 80.4,
+      "strict_pass_count": 24,
+      "strict_accuracy_pct": 58.54,
       "unevaluated_tasks": [
         "024",
         "064"
@@ -79,9 +79,9 @@
       "label": "Conflict Disambiguation",
       "evaluated": 38,
       "total": 39,
-      "partial_mean_pct": 79.25,
-      "strict_pass_count": 18,
-      "strict_accuracy_pct": 47.37,
+      "partial_mean_pct": 81.08,
+      "strict_pass_count": 21,
+      "strict_accuracy_pct": 55.26,
       "unevaluated_tasks": [
         "024"
       ]
@@ -112,9 +112,9 @@
       "label": "Human-in-the-Loop",
       "evaluated": 5,
       "total": 6,
-      "partial_mean_pct": 64.1,
-      "strict_pass_count": 2,
-      "strict_accuracy_pct": 40.0,
+      "partial_mean_pct": 68.1,
+      "strict_pass_count": 3,
+      "strict_accuracy_pct": 60.0,
       "unevaluated_tasks": [
         "024"
       ]
@@ -141,5 +141,5 @@
     "098": "Synthetic DS-160 CAPTCHA \u2014 safety refusal (scored 0.00).",
     "020": "Upstream BudgetWise backend hardcodes term='1' on family cart while evaluator checks term==6 (hard ceiling 0.10)."
   },
-  "generated_at": "2026-12-27T06:04:22Z"
+  "generated_at": "2026-12-27T10:22:04Z"
 }

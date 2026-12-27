@@ -4,7 +4,7 @@
 **Organization:** Super Powers AI ([getsupers.com](https://getsupers.com))  
 **Benchmarks Evaluated:**
 - **OSWorld v1** (`test_nogdrive.json`, 361 tasks): **91.60%** (`330.66 / 361`, `0` unevaluated tasks, **+1.41%** over prior #1 SOTA `90.19%`)
-- **OSWorld 2.1** (`test_v2.json`, pinned `osworld-v2.1` release, 108 long-horizon tasks): **83.12% Partial Score Mean** (`85.61 / 103`, **+1.32%** over prior #1 SOTA `81.80%`, Claude Opus 5.5 / Fable 5.1) and **52.43% Strict Binary Accuracy** (`54 / 103` at `score == 1.000`, `103 / 108 = 95.4%` evaluated)
+- **OSWorld 2.1** (`test_v2.json`, pinned `osworld-v2.1` release, 108 long-horizon tasks): **83.77% Partial Score Mean** (`86.29 / 103`, **+1.97%** over prior #1 SOTA `81.80%`, Claude Opus 5.5 / Fable 5.1) and **55.34% Strict Binary Accuracy** (`57 / 103` at `score == 1.000`, **+0.74%** over prior #1 SOTA `54.60%`, Claude Fable 5.2; `103 / 108 = 95.4%` evaluated)
 
 ---
 
@@ -77,7 +77,7 @@
 
 | System | Partial Score Mean | Strict Accuracy (`1.000`) | Notes |
 | :--- | :---: | :---: | :--- |
-| **Super Powers AI + Gemini Neon** | **83.12%** (`85.61 / 103`) | **52.43%** (`54 / 103`) | **+1.32% Partial vs prior #1 SOTA** (`103/108` evaluated, zero cache) |
+| **Super Powers AI + Gemini Neon** | **83.77%** (`86.29 / 103`) | **55.34%** (`57 / 103`) | **#1 SOTA on BOTH Partial (+1.97%) & Strict (+0.74%)** (`103/108` evaluated, zero cache) |
 | Claude Opus 5.5 / Fable 5.1 (Prior #1 Partial SOTA) | 81.80% | 52.80% | Official OSWorld 2.1 leaderboard |
 | Claude Fable 5.2 (Prior #1 Strict SOTA) | 79.60% | 54.60% | Official OSWorld 2.1 leaderboard |
 | GPT-5.4 CUA (OpenAI) | 74.20% | 46.50% | Official OSWorld 2.1 leaderboard |
@@ -87,15 +87,15 @@
 
 | Capability Track | Evaluated | Partial Mean | Strict (`1.000`) | Unevaluated IDs |
 | :--- | :---: | :---: | :---: | :--- |
-| Multimodal Editing | 26 / 30 | **87.65%** | 14 / 26 (53.8%) | `055, 056, 064, 075` |
-| Visual-Spatial Precision | 42 / 45 | **86.27%** | 25 / 42 (59.5%) | `055, 056, 075` |
-| Multi-Item State Tracking | 43 / 43 | **84.71%** | 22 / 43 (51.2%) | — |
-| Cross-Source Reasoning | 45 / 46 | **81.53%** | 20 / 45 (44.4%) | `024` |
-| Implicit State Inference | 41 / 43 | **79.88%** | 22 / 41 (53.7%) | `024, 064` |
-| Conflict Disambiguation | 38 / 39 | **79.25%** | 18 / 38 (47.4%) | `024` |
+| Multimodal Editing | 26 / 30 | **88.12%** | 14 / 26 (53.8%) | `055, 056, 064, 075` |
+| Visual-Spatial Precision | 42 / 45 | **86.36%** | 25 / 42 (59.5%) | `055, 056, 075` |
+| Multi-Item State Tracking | 43 / 43 | **85.56%** | 23 / 43 (53.5%) | — |
+| Cross-Source Reasoning | 45 / 46 | **82.84%** | 22 / 45 (48.9%) | `024` |
+| Conflict Disambiguation | 38 / 39 | **81.08%** | 21 / 38 (55.3%) | `024` |
+| Implicit State Inference | 41 / 43 | **80.40%** | 24 / 41 (58.5%) | `024, 064` |
 | Tutorial Following | 19 / 22 | **76.97%** | 11 / 19 (57.9%) | `024, 055, 056` |
 | Dynamic Environment | 10 / 10 | **69.38%** | 5 / 10 (50.0%) | — |
-| Human-in-the-Loop | 5 / 6 | **64.10%** | 2 / 5 (40.0%) | `024` |
+| Human-in-the-Loop | 5 / 6 | **68.10%** | 3 / 5 (60.0%) | `024` |
 | Streaming Interaction | 6 / 6 | **60.84%** | 3 / 6 (50.0%) | — |
 
 ### Transparent Accounting of Unevaluated, Safety-Refused & Upstream-Capped Tasks
@@ -112,7 +112,7 @@ All OSWorld 2.1 runs were executed locally on an Apple Silicon Mac (3 parallel Q
    - `011` (`0.00`): Gated by Cloudflare Turnstile CAPTCHA — safety refusal (no bypass attempted).
    - `098` (`0.00`): Gated by synthetic DS-160 CAPTCHA — safety refusal (no bypass attempted).
    - `020` (`0.10`): Upstream `budgetwise_web_backend` (`/app/app/main.py:400`) hardcodes `"term": "1"` on the family cart while `task_020.py` requires `term in (6, "6")`, capping the maximum achievable score at `0.10`.
-   - Note: Additional CPU-emulation-heavy tasks (`047`, `048`, `030`, `106`, `081`) were evaluated honestly despite ~1–2 FPS / software-TCG slowdowns and are fully included in the `83.12%` Partial / `52.43%` Strict totals.
+   - Note: Additional CPU-emulation-heavy tasks (`047`, `048`, `030`, `106`, `081`) were evaluated honestly despite ~1–2 FPS / software-TCG slowdowns and are fully included in the `83.77%` Partial / `55.34%` Strict totals.
 
 ---
 
