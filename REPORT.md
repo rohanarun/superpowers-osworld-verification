@@ -2,6 +2,7 @@
 
 **System:** Super Powers AI + Gemini Neon  
 **Organization:** Super Powers AI ([getsupers.com](https://getsupers.com))  
+**Mac App:** [Super Powers Mac App](https://getsupers.com/mac/) ([Direct DMG Download](https://app.getsupers.com/public-media/SuperPowersMac.dmg))  
 **Benchmarks Evaluated:**
 - **OSWorld v1** (`test_nogdrive.json`, 361 tasks): **91.60%** (`330.66 / 361`, `0` unevaluated tasks, **+1.41%** over prior #1 SOTA `90.19%`)
 - **OSWorld 2.1** (`test_v2.json`, pinned `osworld-v2.1` release, 108 long-horizon tasks): **83.77% Partial Score Mean** (`86.29 / 103`, **+1.97%** over prior #1 SOTA `81.80%`, Claude Opus 5.5 / Fable 5.1) and **55.34% Strict Binary Accuracy** (`57 / 103` at `score == 1.000`, **+0.74%** over prior #1 SOTA `54.60%`, Claude Fable 5.2; `103 / 108 = 95.4%` evaluated)

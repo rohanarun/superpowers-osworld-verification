@@ -1,5 +1,7 @@
 # Super Powers AI + Gemini Neon — OSWorld v1 & OSWorld 2.1 Benchmark Proof Bundle
 
+**[getsupers.com](https://getsupers.com)** · **[Super Powers Mac App](https://getsupers.com/mac/)** ([Download DMG](https://app.getsupers.com/public-media/SuperPowersMac.dmg)) · **[Technical Report](REPORT.md)**
+
 ![OSWorld 2.1 SOTA Leaderboard](charts/sota_leaderboard_v21_landing_theme.png)
 
 ![OSWorld 2.1 10-Track Breakdown](charts/osworld_v21_tracks_landing_theme.png)
