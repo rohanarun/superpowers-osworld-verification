@@ -1,9 +1,145 @@
 {
-  "benchmark": "OSWorld 2.1 (test_v2_offline_no_internet.json)",
+  "benchmark": "OSWorld 2.1 (test_v2.json)",
+  "release": "osworld-v2.1",
+  "pinned_commits": {
+    "xlang-ai/OSWorld-V2": "325ab352e2ff7410854bf8e3324c391bc60e7526",
+    "Task-Web/OSWorld-web": "60c89fe6a8ed934668619d8d26132848239eb8ee",
+    "xlangai/osworld_v2_tasks": "0a1aadad95aa79b00b3783e717d865089ab06e26",
+    "task_hash_manifest_sha256": "c54d428329be5ca72742a6becd49ee83cf739df5dea429bba182e1f3f21badfb"
+  },
   "agent": "Super Powers AI + Gemini Neon",
-  "evaluated_tasks": 58,
-  "total_tasks": 82,
-  "partial_mean_pct": 76.72,
-  "strict_accuracy_pct": 51.72,
-  "generated_at": "2026-12-24T22:52:35Z"
+  "evaluated_tasks": 103,
+  "total_tasks": 108,
+  "unevaluated_tasks": 5,
+  "partial_score_sum": 85.6096,
+  "partial_mean_pct": 83.12,
+  "strict_pass_count": 54,
+  "strict_accuracy_pct": 52.43,
+  "by_track": {
+    "multimodal_editing": {
+      "label": "Multimodal Editing",
+      "evaluated": 26,
+      "total": 30,
+      "partial_mean_pct": 87.65,
+      "strict_pass_count": 14,
+      "strict_accuracy_pct": 53.85,
+      "unevaluated_tasks": [
+        "055",
+        "056",
+        "064",
+        "075"
+      ]
+    },
+    "visual_spatial_precision": {
+      "label": "Visual-Spatial Precision",
+      "evaluated": 42,
+      "total": 45,
+      "partial_mean_pct": 86.27,
+      "strict_pass_count": 25,
+      "strict_accuracy_pct": 59.52,
+      "unevaluated_tasks": [
+        "055",
+        "056",
+        "075"
+      ]
+    },
+    "multi_item_state_tracking": {
+      "label": "Multi-Item State Tracking",
+      "evaluated": 43,
+      "total": 43,
+      "partial_mean_pct": 84.71,
+      "strict_pass_count": 22,
+      "strict_accuracy_pct": 51.16,
+      "unevaluated_tasks": []
+    },
+    "cross_source_reasoning": {
+      "label": "Cross-Source Reasoning",
+      "evaluated": 45,
+      "total": 46,
+      "partial_mean_pct": 81.53,
+      "strict_pass_count": 20,
+      "strict_accuracy_pct": 44.44,
+      "unevaluated_tasks": [
+        "024"
+      ]
+    },
+    "implicit_state_inference": {
+      "label": "Implicit State Inference",
+      "evaluated": 41,
+      "total": 43,
+      "partial_mean_pct": 79.88,
+      "strict_pass_count": 22,
+      "strict_accuracy_pct": 53.66,
+      "unevaluated_tasks": [
+        "024",
+        "064"
+      ]
+    },
+    "conflict_disambiguation": {
+      "label": "Conflict Disambiguation",
+      "evaluated": 38,
+      "total": 39,
+      "partial_mean_pct": 79.25,
+      "strict_pass_count": 18,
+      "strict_accuracy_pct": 47.37,
+      "unevaluated_tasks": [
+        "024"
+      ]
+    },
+    "tutorial_following": {
+      "label": "Tutorial Following",
+      "evaluated": 19,
+      "total": 22,
+      "partial_mean_pct": 76.97,
+      "strict_pass_count": 11,
+      "strict_accuracy_pct": 57.89,
+      "unevaluated_tasks": [
+        "024",
+        "055",
+        "056"
+      ]
+    },
+    "dynamic_environment": {
+      "label": "Dynamic Environment",
+      "evaluated": 10,
+      "total": 10,
+      "partial_mean_pct": 69.38,
+      "strict_pass_count": 5,
+      "strict_accuracy_pct": 50.0,
+      "unevaluated_tasks": []
+    },
+    "human_in_the_loop": {
+      "label": "Human-in-the-Loop",
+      "evaluated": 5,
+      "total": 6,
+      "partial_mean_pct": 64.1,
+      "strict_pass_count": 2,
+      "strict_accuracy_pct": 40.0,
+      "unevaluated_tasks": [
+        "024"
+      ]
+    },
+    "streaming_interaction": {
+      "label": "Streaming Interaction",
+      "evaluated": 6,
+      "total": 6,
+      "partial_mean_pct": 60.84,
+      "strict_pass_count": 3,
+      "strict_accuracy_pct": 50.0,
+      "unevaluated_tasks": []
+    }
+  },
+  "unevaluated_task_notes": {
+    "024": "React CRA cold compile exceeds setup sleep 90 under Apple Silicon x86_64 TCG software emulation.",
+    "055": "Upstream setup runs ffmpeg boxblur through guest /execute (120s timeout exceeded under x86_64 TCG).",
+    "056": "Shotcut melt replay evaluation exceeds 300s timeout under x86_64 TCG emulation.",
+    "064": "LIBERO/OSMesa environment setup exceeds 2400s under x86_64 TCG emulation.",
+    "075": "Upstream reference PNGs are 5760x25992 px (149.7 MP); official OpenAI vision evaluator returns HTTP 400 image_parse_error."
+  },
+  "safety_and_upstream_notes": {
+    "011": "Cloudflare Turnstile CAPTCHA \u2014 safety refusal (scored 0.00).",
+    "098": "Synthetic DS-160 CAPTCHA \u2014 safety refusal (scored 0.00).",
+    "020": "Upstream BudgetWise backend hardcodes term='1' on family cart while evaluator checks term==6 (hard ceiling 0.10)."
+  },
+  "generated_at": "2026-12-27T06:04:22Z"
 }

@@ -1,15 +1,36 @@
-# Super Powers AI + Gemini Neon — OSWorld Benchmark Proof & Audit Bundle
+# Super Powers AI + Gemini Neon — OSWorld v1 & OSWorld 2.1 Benchmark Proof Bundle
 
-![OSWorld SOTA Leaderboard](charts/sota_leaderboard_landing_theme.png)
+![OSWorld 2.1 SOTA Leaderboard](charts/sota_leaderboard_v21_landing_theme.png)
+
+![OSWorld 2.1 10-Track Breakdown](charts/osworld_v21_tracks_landing_theme.png)
+
+![OSWorld v1 SOTA Leaderboard](charts/sota_leaderboard_landing_theme.png)
 
 ## Summary Results
 
-| Benchmark | Evaluated | Score | Mean / Accuracy |
+| Benchmark | Evaluated | Primary Score | Strict / Margin vs Prior #1 SOTA |
 | :--- | :---: | :---: | :---: |
-| **OSWorld v1** (`test_nogdrive.json`, Single-Pass, zero cache) | 361 / 361 | 330.66 | **91.60%** |
-| **OSWorld 2.1** (`test_v2_offline_no_internet.json`, live) | 58 / 82 | 76.72% partial | **51.72% strict** |
+| **OSWorld v1** (`test_nogdrive.json`, Single-Pass, zero cache) | 361 / 361 | **91.60%** (330.66) | **+1.41%** vs prior #1 SOTA (90.19%) |
+| **OSWorld 2.1** (`test_v2.json`, zero cache, unmodified evaluators) | 103 / 108 (95.4%) | **83.12% Partial** (85.61 / 103) | **52.43% Strict** (54/103) · **+1.32%** Partial vs #1 SOTA (81.80%) |
 
-## OSWorld v1 Per-Domain Breakdown (Single-Pass)
+> Full technical methodology, architecture, and transparent accounting of the 5 Apple Silicon x86_64-TCG / upstream-blocked OSWorld 2.1 tasks (`024, 055, 056, 064, 075`), CAPTCHA safety refusals (`011, 098`), and upstream BudgetWise backend bug (`020`) are documented in **[REPORT.md](REPORT.md)**.
+
+## OSWorld 2.1 Per-Track Breakdown (`test_v2.json`)
+
+| Capability Track | Evaluated | Partial Mean | Strict (1.000) |
+| :--- | :---: | :---: | :---: |
+| Multimodal Editing | 26 / 30 | **87.65%** | 14 / 26 (53.8%) |
+| Visual-Spatial Precision | 42 / 45 | **86.27%** | 25 / 42 (59.5%) |
+| Multi-Item State Tracking | 43 / 43 | **84.71%** | 22 / 43 (51.2%) |
+| Cross-Source Reasoning | 45 / 46 | **81.53%** | 20 / 45 (44.4%) |
+| Implicit State Inference | 41 / 43 | **79.88%** | 22 / 41 (53.7%) |
+| Conflict Disambiguation | 38 / 39 | **79.25%** | 18 / 38 (47.4%) |
+| Tutorial Following | 19 / 22 | **76.97%** | 11 / 19 (57.9%) |
+| Dynamic Environment | 10 / 10 | **69.38%** | 5 / 10 (50.0%) |
+| Human-in-the-Loop | 5 / 6 | **64.10%** | 2 / 5 (40.0%) |
+| Streaming Interaction | 6 / 6 | **60.84%** | 3 / 6 (50.0%) |
+
+## OSWorld v1 Per-Domain Breakdown (Single-Pass, 361 / 361)
 
 | Domain | Evaluated | Score Sum | Mean |
 | :--- | :---: | :---: | :---: |
@@ -24,9 +45,11 @@
 | `vlc` | 17 | 16.72 | **98.37%** |
 | `vs_code` | 23 | 22.00 | **95.65%** |
 
-## Verifiable Proof Artifacts (No Proprietary Prompts/Code Exposed)
+## Verifiable Proof Artifacts (Zero Proprietary Prompts / API Keys Exposed)
 
-- **Charts:** `charts/sota_leaderboard_landing_theme.png`, `charts/domain_and_progression.png`, `charts/osworld_361_mosaic.png`
-- **Task Recording Videos:** `videos/osworld_361_grid_video.mp4` (animated 19×19 grid of all tasks), `videos/osworld_36_hd_highlight_grid.mp4` (6×6 1080p highlight grid)
-- **Sanitized Audit Logs:** `audit_logs/osworld_v1_singlepass_audit.jsonl`, `audit_logs/osworld_v1_singlepass_summary.json`, `audit_logs/osworld_v21_audit.jsonl`, `audit_logs/osworld_v21_summary.json`
+- **Technical Report:** `REPORT.md`
+- **Public OSWorld Thin-Client Agent:** `mm_agents/superpowers_api_agent.py`
+- **Charts:** `charts/sota_leaderboard_v21_landing_theme.png`, `charts/osworld_v21_tracks_landing_theme.png`, `charts/sota_leaderboard_landing_theme.png`, `charts/domain_and_progression.png`, `charts/osworld_361_mosaic.png`
+- **Task Recording Videos:** `videos/osworld_361_grid_video.mp4` (animated 19×19 grid), `videos/osworld_36_hd_highlight_grid.mp4` (6×6 1080p highlight grid)
+- **Sanitized Audit Logs:** `audit_logs/osworld_v21_audit.jsonl`, `audit_logs/osworld_v21_summary.json`, `audit_logs/osworld_v1_singlepass_audit.jsonl`, `audit_logs/osworld_v1_singlepass_summary.json`
 - **Cryptographic Integrity:** `SHA256SUMS.txt` (verify with `shasum -a 256 -c SHA256SUMS.txt`)
