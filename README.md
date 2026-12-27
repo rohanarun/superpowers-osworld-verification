@@ -49,7 +49,7 @@
 
 - **Technical Report:** `REPORT.md`
 - **Public OSWorld Thin-Client Agent:** `mm_agents/superpowers_api_agent.py`
-- **Charts:** `charts/sota_leaderboard_v21_landing_theme.png`, `charts/osworld_v21_tracks_landing_theme.png`, `charts/sota_leaderboard_landing_theme.png`, `charts/domain_and_progression.png`, `charts/osworld_361_mosaic.png`
-- **Task Recording Videos:** `videos/osworld_361_grid_video.mp4` (animated 19×19 grid), `videos/osworld_36_hd_highlight_grid.mp4` (6×6 1080p highlight grid)
+- **Charts & Contact Mosaics:** `charts/sota_leaderboard_v21_landing_theme.png`, `charts/osworld_v21_tracks_landing_theme.png`, `charts/osworld_v21_103_mosaic.png`, `charts/sota_leaderboard_landing_theme.png`, `charts/domain_and_progression.png`, `charts/osworld_361_mosaic.png`
+- **Task Recording Wall Videos:** `videos/osworld_v21_103_grid_video.mp4` (animated 11×10 wall of all 103 evaluated OSWorld 2.1 tasks), `videos/osworld_v21_36_hd_highlight_grid.mp4` (6×6 HD wall of 36 strict 1.000 passes), `videos/osworld_361_grid_video.mp4` (animated 19×19 OSWorld v1 wall), `videos/osworld_36_hd_highlight_grid.mp4` (6×6 1080p OSWorld v1 highlight wall)
 - **Sanitized Audit Logs:** `audit_logs/osworld_v21_audit.jsonl`, `audit_logs/osworld_v21_summary.json`, `audit_logs/osworld_v1_singlepass_audit.jsonl`, `audit_logs/osworld_v1_singlepass_summary.json`
 - **Cryptographic Integrity:** `SHA256SUMS.txt` (verify with `shasum -a 256 -c SHA256SUMS.txt`)

@@ -139,6 +139,6 @@ All OSWorld 2.1 runs were executed locally on an Apple Silicon Mac (3 parallel Q
 All verification assets in this repository are cryptographically hashed in `SHA256SUMS.txt` (`shasum -a 256 -c SHA256SUMS.txt`):
 - **Public OSWorld Agent Interface:** `mm_agents/superpowers_api_agent.py`
 - **OSWorld 2.1 Audit Logs:** `audit_logs/osworld_v21_audit.jsonl` (103 evaluated tasks) and `audit_logs/osworld_v21_summary.json`
-- **OSWorld 2.1 Charts:** `charts/sota_leaderboard_v21_landing_theme.png` and `charts/osworld_v21_tracks_landing_theme.png`
+- **OSWorld 2.1 Charts & Wall Recordings:** `charts/sota_leaderboard_v21_landing_theme.png`, `charts/osworld_v21_tracks_landing_theme.png`, `charts/osworld_v21_103_mosaic.png`, `videos/osworld_v21_103_grid_video.mp4` (11×10 animated wall of all 103 evaluated tasks), and `videos/osworld_v21_36_hd_highlight_grid.mp4` (6×6 HD wall of 36 strict 1.000 passes)
 - **OSWorld v1 Audit Logs:** `audit_logs/osworld_v1_singlepass_audit.jsonl` (361 tasks) and `audit_logs/osworld_v1_singlepass_summary.json`
 - **OSWorld v1 Charts & Visual Proof:** `charts/sota_leaderboard_landing_theme.png`, `charts/osworld_361_mosaic.png`, `videos/osworld_361_grid_video.mp4`, and `videos/osworld_36_hd_highlight_grid.mp4`
