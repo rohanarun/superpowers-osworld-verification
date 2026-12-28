@@ -5,6 +5,7 @@ intelligence runs privately behind SUPERS_OSWORLD_API_URL.
 """
 import base64
 import os
+import time
 import uuid
 from typing import Any, Dict, List, Optional, Tuple
 import requests
@@ -21,7 +22,7 @@ class SuperPowersAPIAgent:
         max_steps: int = 65,
         action_space: str = "pyautogui",
         observation_type: str = "screenshot",
-        timeout: int = 180,
+        timeout: int = 420,
     ):
         self.api_url = (api_url or os.environ.get("SUPERS_OSWORLD_API_URL", "http://127.0.0.1:8787")).rstrip("/")
         self.api_key = api_key or os.environ.get("SUPERS_OSWORLD_API_KEY", "")
@@ -34,6 +35,7 @@ class SuperPowersAPIAgent:
         self.last_bash_result: Optional[Dict[str, Any]] = None
         self.last_user_reply: Optional[str] = None
         self.last_need_screenshot: bool = True
+        self.last_pause: float = 1.5
 
     def _headers(self) -> Dict[str, str]:
         h = {"Content-Type": "application/json"}
@@ -55,6 +57,7 @@ class SuperPowersAPIAgent:
         self.last_bash_result = None
         self.last_user_reply = None
         self.last_need_screenshot = True
+        self.last_pause = 1.5
 
     def predict(
         self,
@@ -76,24 +79,40 @@ class SuperPowersAPIAgent:
             "screenshot_b64": screenshot_b64,
             "last_bash_result": self.last_bash_result,
             "last_user_reply": self.last_user_reply,
-            "has_user_simulator": bool(has_user_simulator or user_simulator_fn is not None),
+            "has_user_simulator": bool(has_user_simulator),
             "budget_note": budget_note,
             "max_steps": self.max_steps,
             "guest_date": guest_date,
         }
-        resp = requests.post(
-            f"{self.api_url}/v1/osworld/step",
-            json=payload,
-            headers=self._headers(),
-            timeout=self.timeout,
-        )
-        resp.raise_for_status()
+        resp = None
+        last_exc: Optional[Exception] = None
+        for attempt in range(3):
+            try:
+                resp = requests.post(
+                    f"{self.api_url}/v1/osworld/step",
+                    json=payload,
+                    headers=self._headers(),
+                    timeout=self.timeout,
+                )
+                if resp.status_code in (429, 502, 503, 504) and attempt < 2:
+                    time.sleep(2.0 * (attempt + 1))
+                    continue
+                resp.raise_for_status()
+                break
+            except requests.RequestException as exc:
+                last_exc = exc
+                if attempt < 2:
+                    time.sleep(2.0 * (attempt + 1))
+                    continue
+                raise
+        assert resp is not None
         data = resp.json()
 
         atype = str(data.get("action_type", "gui")).strip().lower()
         action = str(data.get("action", "")).strip()
         thought = str(data.get("thought", ""))
         self.last_need_screenshot = bool(data.get("need_screenshot", True))
+        self.last_pause = float(data.get("pause", 1.5))
         self.last_bash_result = None
         self.last_user_reply = None
 

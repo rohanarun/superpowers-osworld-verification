@@ -29,6 +29,7 @@ import argparse
 import json
 import os
 import pathlib
+import shutil
 import sys
 import time
 from typing import Any, Dict, List, Optional
@@ -104,16 +105,32 @@ def make_user_simulator_fn(env):
     return _ask_user
 
 
-def extract_instruction(task_obj, env, obs, phases) -> str:
+def extract_task_instruction(task_obj) -> str:
+    if task_obj is None:
+        return ""
+    if isinstance(task_obj, dict) or (hasattr(task_obj, "get") and callable(getattr(task_obj, "get"))):
+        try:
+            val = task_obj.get("instruction", None)
+        except TypeError:
+            val = task_obj.get("instruction")
+        if val:
+            return str(val)
+    val = getattr(task_obj, "instruction", "")
+    return str(val) if val else ""
+
+
+def extract_instruction(task_obj, env, obs, phases, pre_reset_instruction: str = "") -> str:
     if phases and isinstance(phases[0], dict) and phases[0].get("instruction"):
         return str(phases[0]["instruction"])
-    if isinstance(task_obj, dict) and task_obj.get("instruction"):
-        return str(task_obj["instruction"])
-    if isinstance(obs, dict) and obs.get("instruction"):
-        return str(obs["instruction"])
-    if getattr(env, "instruction", None):
-        return str(env.instruction)
-    return str(getattr(task_obj, "instruction", "") or "")
+    post_task_instr = extract_task_instruction(task_obj)
+    if post_task_instr and post_task_instr != pre_reset_instruction:
+        return post_task_instr
+    obs_instr = obs.get("instruction") if isinstance(obs, dict) else None
+    env_instr = getattr(env, "instruction", None)
+    for cand in (obs_instr, env_instr, post_task_instr, pre_reset_instruction):
+        if cand:
+            return str(cand)
+    return ""
 
 
 def run_task(
@@ -131,6 +148,7 @@ def run_task(
         traj_path.unlink()
 
     agent.reset()
+    pre_reset_instruction = extract_task_instruction(task_obj)
     obs = env.reset(task_config=task_obj)
     guest_base = resolve_guest_base_url(env)
     guest_bash_fn = make_guest_bash_fn(guest_base, timeout=240)
@@ -141,7 +159,7 @@ def run_task(
     phase_total_score = 0.0
     phase_final_evaluated = False
 
-    instruction = extract_instruction(task_obj, env, obs, phases)
+    instruction = extract_instruction(task_obj, env, obs, phases, pre_reset_instruction=pre_reset_instruction)
     if instruction:
         env.instruction = instruction
         sim = getattr(env, "user_simulator", None)
@@ -156,7 +174,15 @@ def run_task(
 
     guest_date = ""
     try:
-        gd = guest_bash_fn("date -Iseconds && date")
+        init_cmd = (
+            "(DISPLAY=:0 xrandr --output Virtual-1 --mode 1920x1080 || true; "
+            "DISPLAY=:0 xset s off -dpms s noblank || true; "
+            "gsettings set org.gnome.desktop.session idle-delay 0 || true; "
+            "gsettings set org.gnome.desktop.screensaver lock-enabled false || true; "
+            "DISPLAY=:0 xdotool mousemove_relative 1 0 || true) >/dev/null 2>&1; "
+            "date -Iseconds && date"
+        )
+        gd = guest_bash_fn(init_cmd)
         guest_date = (gd.get("output") or "").strip()
     except Exception:
         pass
@@ -208,7 +234,7 @@ def run_task(
             instruction=instruction,
             obs=obs or {},
             guest_bash_fn=_logged_bash,
-            user_simulator_fn=_logged_ask_user if has_user_simulator else None,
+            user_simulator_fn=_logged_ask_user,
             has_user_simulator=has_user_simulator,
             guest_date=guest_date,
             budget_note=budget_note,
@@ -229,7 +255,7 @@ def run_task(
             action_type = "bash"
             logged_action = bash_record["command"]
             capture_screenshot = bool(agent.last_need_screenshot)
-            time.sleep(0.5)
+            time.sleep(min(max(0.0, float(getattr(agent, "last_pause", 0.5))), 10.0))
             obs = env._get_obs() if capture_screenshot else {}
         elif upper_act == "DONE" and phases:
             cur_p = phases[phase_idx]
@@ -265,13 +291,13 @@ def run_task(
         elif upper_act == "WAIT":
             env.is_environment_used = True
             env.action_history.append("WAIT")
-            time.sleep(2.0)
+            time.sleep(float(getattr(agent, "last_pause", 2.0)))
             obs = env._get_obs()
             action_type = "wait"
             logged_action = "WAIT"
         else:
             action_count += 1
-            obs, _reward, done, _info = env.step(act, pause=1.5)
+            obs, _reward, done, _info = env.step(act, pause=float(getattr(agent, "last_pause", 1.5)))
             action_type = "gui"
             logged_action = act
 
@@ -303,6 +329,8 @@ def run_task(
         if terminal_action in ("DONE", "FAIL") or done:
             break
 
+    if terminal_action not in ("DONE", "FAIL"):
+        env.step("DONE", pause=0)
     if phases:
         if not phase_final_evaluated and phase_idx < len(phases):
             cur_p = phases[phase_idx]
@@ -352,23 +380,45 @@ def main() -> int:
     p.add_argument("--api_url", default=os.environ.get("SUPERS_OSWORLD_API_URL", "http://127.0.0.1:8787"))
     p.add_argument("--api_key", default=os.environ.get("SUPERS_OSWORLD_API_KEY", ""))
     p.add_argument("--website_host_suffix", default=os.environ.get("WEBSITE_HOST_SUFFIX", "site.hku.icu"))
-    p.add_argument("--max_steps", type=int, default=110)
-    p.add_argument("--max_task_seconds", type=float, default=3600.0)
+    p.add_argument("--max_steps", type=int, default=140)
+    p.add_argument("--max_task_seconds", type=float, default=0.0, help="Optional per-task wall-clock cap in seconds (0 = unlimited, bounded by --max_steps).")
     p.add_argument("--task_ids", nargs="*", default=None, help="Optional subset of task IDs (e.g. 001 007 023).")
+    p.add_argument("--skip_existing", action="store_true", help="Skip tasks that already have a valid evaluation.json.")
+    p.add_argument("--summary_path", default=None, help="Optional explicit path for this process's summary JSON.")
     args = p.parse_args()
 
     os.environ["WEBSITE_HOST_SUFFIX"] = args.website_host_suffix
     os.environ.setdefault("OSWORLD_BENCHMARK_RELEASE", "osworld-v2.1")
 
     v2_root = pathlib.Path(args.osworld_v2_root).resolve()
+    try:
+        import dotenv  # type: ignore
+        if (v2_root / ".env").exists():
+            dotenv.load_dotenv(v2_root / ".env", override=False)
+    except Exception:
+        pass
+    local_assets_cache = v2_root / "cache" / "osworld_v2_assets_v2.1"
+    if local_assets_cache.exists():
+        os.environ.setdefault("OSWORLD_FILE_BASE_URL", str(local_assets_cache))
     repo_root = pathlib.Path(__file__).resolve().parent.parent
-    sys.path.insert(0, str(v2_root))
-    sys.path.insert(0, str(repo_root))
+    if str(v2_root) not in sys.path:
+        sys.path.append(str(v2_root))
+    if str(repo_root) not in sys.path:
+        sys.path.insert(0, str(repo_root))
     os.chdir(v2_root)
 
     from desktop_env.desktop_env import DesktopEnv
     from task_loader import find_task_class_path, load_task_from_file
-    from mm_agents.superpowers_api_agent import SuperPowersAPIAgent
+    agent_file = repo_root / "mm_agents" / "superpowers_api_agent.py"
+    if agent_file.exists():
+        import importlib.util
+        _spec = importlib.util.spec_from_file_location("superpowers_api_agent_local", str(agent_file))
+        _mod = importlib.util.module_from_spec(_spec)
+        assert _spec and _spec.loader
+        _spec.loader.exec_module(_mod)
+        SuperPowersAPIAgent = _mod.SuperPowersAPIAgent
+    else:
+        from mm_agents.superpowers_api_agent import SuperPowersAPIAgent
 
     manifest_path = pathlib.Path(args.manifest)
     if not manifest_path.is_absolute():
@@ -381,10 +431,13 @@ def main() -> int:
     result_dir = pathlib.Path(args.result_dir).resolve()
     result_dir.mkdir(parents=True, exist_ok=True)
 
+    pid_cache_dir = result_dir / f".cache_{os.getpid()}"
+    pid_cache_dir.mkdir(parents=True, exist_ok=True)
     env_kwargs: Dict[str, Any] = {
         "provider_name": args.provider_name,
         "snapshot_name": args.snapshot_name,
         "action_space": "pyautogui",
+        "cache_dir": str(pid_cache_dir),
         "screen_size": (1920, 1080),
         "headless": True,
         "require_a11y_tree": False,
@@ -397,6 +450,8 @@ def main() -> int:
         env_kwargs["region"] = args.region
 
     env = DesktopEnv(**env_kwargs)
+    if getattr(env, "server_port", None) is not None:
+        env.server_port = str(env.server_port)
     agent = SuperPowersAPIAgent(
         api_url=args.api_url,
         api_key=args.api_key,
@@ -405,20 +460,81 @@ def main() -> int:
     )
 
     records: List[Dict[str, Any]] = []
+    summary_file = pathlib.Path(args.summary_path).resolve() if args.summary_path else (result_dir / "summary.json")
+
+    def _write_summary() -> None:
+        summary = {
+            "benchmark": "osworld-v2.1",
+            "agent": "Super Powers AI + Gemini Neon",
+            "evaluated_tasks": len(records),
+            "partial_score_sum": sum(float(r.get("score", 0.0) or 0.0) for r in records),
+            "partial_mean_pct": (sum(float(r.get("score", 0.0) or 0.0) for r in records) / len(records) * 100.0) if records else 0.0,
+            "strict_pass_count": sum(1 for r in records if r.get("strict_pass")),
+            "strict_accuracy_pct": (sum(1 for r in records if r.get("strict_pass")) / len(records) * 100.0) if records else 0.0,
+            "results": records,
+            "updated_at": time.time(),
+        }
+        tmp_s = summary_file.with_suffix(".json.tmp")
+        tmp_s.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+        tmp_s.replace(summary_file)
+
     try:
         for tid in tasks:
             task_path = find_task_class_path(tid, str(v2_root / "evaluation_examples"), domain="tasks", eval_version="v2")
             if not task_path:
                 print(f"[v2.1] Skipping missing task {tid}", flush=True)
                 continue
-            task_obj = load_task_from_file(task_path)
-            if isinstance(task_obj, type):
-                task_obj = task_obj()
             out_dir = result_dir / "tasks" / tid
-            rec = run_task(env, agent, tid, task_obj, out_dir, args.max_steps, args.max_task_seconds)
+            eval_file = out_dir / "evaluation.json"
+            if args.skip_existing and eval_file.exists():
+                try:
+                    prev = json.loads(eval_file.read_text(encoding="utf-8"))
+                    if isinstance(prev, dict) and "score" in prev and not prev.get("error"):
+                        records.append(prev)
+                        continue
+                except Exception:
+                    pass
+            rec: Optional[Dict[str, Any]] = None
+            for attempt in range(2):
+                try:
+                    task_obj = load_task_from_file(task_path)
+                    if isinstance(task_obj, type):
+                        task_obj = task_obj()
+                    rec = run_task(env, agent, tid, task_obj, out_dir, args.max_steps, args.max_task_seconds)
+                    break
+                except Exception as exc:
+                    print(f"[v2.1] ERROR on Task {tid} (attempt {attempt + 1}/2): {exc}", flush=True)
+                    if attempt == 0:
+                        time.sleep(5.0)
+                        continue
+                    rec = {
+                        "benchmark": "osworld-v2.1",
+                        "task_id": tid,
+                        "score": 0.0,
+                        "strict_pass": False,
+                        "steps": 0,
+                        "action_count": 0,
+                        "terminal_action": "ERROR",
+                        "has_user_simulator": False,
+                        "error": str(exc),
+                        "evaluated_at": time.time(),
+                    }
+                    out_dir.mkdir(parents=True, exist_ok=True)
+                    eval_file.write_text(json.dumps(rec, indent=2) + "\n", encoding="utf-8")
+            # Prune per-PID temporary downloaded setup assets to avoid disk bloat across 103+ tasks
+            try:
+                for child in pid_cache_dir.iterdir():
+                    if child.is_dir():
+                        shutil.rmtree(child, ignore_errors=True)
+                    else:
+                        child.unlink(missing_ok=True)
+            except Exception:
+                pass
+            assert rec is not None
             records.append(rec)
-            pm = sum(r["score"] for r in records) / len(records) * 100.0
-            sa = sum(1 for r in records if r["strict_pass"]) / len(records) * 100.0
+            _write_summary()
+            pm = sum(float(r.get("score", 0.0) or 0.0) for r in records) / len(records) * 100.0
+            sa = sum(1 for r in records if r.get("strict_pass")) / len(records) * 100.0
             print(
                 f"[v2.1] Task {tid} score={rec['score']:.4f} strict={rec['strict_pass']} "
                 f"({rec['steps']} steps, hitl={rec['has_user_simulator']}) | "
@@ -430,17 +546,9 @@ def main() -> int:
             env.close()
         except Exception:
             pass
+        shutil.rmtree(pid_cache_dir, ignore_errors=True)
 
-    summary = {
-        "benchmark": "osworld-v2.1",
-        "agent": "Super Powers AI + Gemini Neon",
-        "evaluated_tasks": len(records),
-        "partial_mean_pct": (sum(r["score"] for r in records) / len(records) * 100.0) if records else 0.0,
-        "strict_pass_count": sum(1 for r in records if r["strict_pass"]),
-        "strict_accuracy_pct": (sum(1 for r in records if r["strict_pass"]) / len(records) * 100.0) if records else 0.0,
-        "results": records,
-    }
-    (result_dir / "summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+    _write_summary()
     return 0
 
 

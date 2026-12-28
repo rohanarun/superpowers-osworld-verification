@@ -141,5 +141,5 @@
     "098": "Synthetic DS-160 CAPTCHA \u2014 safety refusal (scored 0.00).",
     "020": "Upstream BudgetWise backend hardcodes term='1' on family cart while evaluator checks term==6 (hard ceiling 0.10)."
   },
-  "generated_at": "2026-12-27T10:22:04Z"
+  "generated_at": "2026-12-27T12:26:45Z"
 }
