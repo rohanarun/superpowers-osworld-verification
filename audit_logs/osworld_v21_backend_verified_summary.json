@@ -4,12 +4,12 @@
   "mode": "public_runner_cloudflare_https_backend",
   "prompt_version": "v10",
   "evaluated_tasks": 103,
-  "score_sum": 86.659551,
-  "partial_pct": 84.14,
-  "strict_pass_count": 56,
-  "strict_pct": 54.37,
+  "score_sum": 86.590061,
+  "partial_pct": 84.07,
+  "strict_pass_count": 58,
+  "strict_pct": 56.31,
   "error_count": 0,
-  "updated_at": "2026-12-28T18:54:00Z",
+  "updated_at": "2026-12-28T20:30:15Z",
   "results": [
     {
       "benchmark": "osworld-v2.1",
@@ -861,14 +861,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "053",
-      "score": 0.9951944263278364,
-      "strict_pass": false,
-      "steps": 24,
-      "action_count": 23,
+      "score": 1.0,
+      "strict_pass": true,
+      "steps": 36,
+      "action_count": 35,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798427625.197658
+      "evaluated_at": 1798487858.2343621
     },
     {
       "benchmark": "osworld-v2.1",
@@ -1074,14 +1074,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "071",
-      "score": 0.9583,
-      "strict_pass": false,
-      "steps": 27,
-      "action_count": 26,
+      "score": 1.0,
+      "strict_pass": true,
+      "steps": 30,
+      "action_count": 29,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798439665.830252
+      "evaluated_at": 1798488492.202074
     },
     {
       "benchmark": "osworld-v2.1",
@@ -1291,10 +1291,10 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "089",
-      "score": 0.945,
+      "score": 0.83,
       "strict_pass": false,
-      "steps": 21,
-      "action_count": 20,
+      "steps": 18,
+      "action_count": 17,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": {
@@ -1305,7 +1305,7 @@
           "sidebar_buttons": true,
           "right": true,
           "left": true,
-          "animation": false
+          "animation": true
         },
         "css": {
           "light_palette": true,
@@ -1315,7 +1315,7 @@
           "sidebar_layout": true,
           "sidebar_style": true,
           "main_position": true,
-          "proportions": true,
+          "proportions": false,
           "figure_contain": true,
           "figure_center": true,
           "active_style": true
@@ -1342,48 +1342,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1374.734375,
-                  "y": 517.5,
+                  "x": 1360.59375,
+                  "y": 531.765625,
                   "w": 354.8125,
                   "h": 18
                 }
@@ -1587,48 +1587,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1438.765625,
-                  "y": 517.5,
+                  "x": 1424.625,
+                  "y": 531.765625,
                   "w": 226.75,
                   "h": 18
                 }
@@ -1832,48 +1832,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1423.1875,
-                  "y": 517.5,
+                  "x": 1409.03125,
+                  "y": 531.765625,
                   "w": 257.921875,
                   "h": 18
                 }
@@ -2077,48 +2077,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1374.734375,
-                  "y": 517.5,
+                  "x": 1360.59375,
+                  "y": 531.765625,
                   "w": 354.8125,
                   "h": 18
                 }
@@ -2322,48 +2322,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1374.734375,
-                  "y": 517.5,
+                  "x": 1360.59375,
+                  "y": 531.765625,
                   "w": 354.8125,
                   "h": 18
                 }
@@ -2567,48 +2567,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1374.734375,
-                  "y": 517.5,
+                  "x": 1360.59375,
+                  "y": 531.765625,
                   "w": 354.8125,
                   "h": 18
                 }
@@ -2812,48 +2812,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1423.1875,
-                  "y": 517.5,
+                  "x": 1409.03125,
+                  "y": 531.765625,
                   "w": 257.921875,
                   "h": 18
                 }
@@ -3057,48 +3057,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1438.765625,
-                  "y": 517.5,
+                  "x": 1424.625,
+                  "y": 531.765625,
                   "w": 226.75,
                   "h": 18
                 }
@@ -3302,48 +3302,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1438.765625,
-                  "y": 517.5,
+                  "x": 1424.625,
+                  "y": 531.765625,
                   "w": 226.75,
                   "h": 18
                 }
@@ -3547,48 +3547,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1438.765625,
-                  "y": 517.5,
+                  "x": 1424.625,
+                  "y": 531.765625,
                   "w": 226.75,
                   "h": 18
                 }
@@ -3792,48 +3792,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1423.1875,
-                  "y": 517.5,
+                  "x": 1409.03125,
+                  "y": 531.765625,
                   "w": 257.921875,
                   "h": 18
                 }
@@ -4037,48 +4037,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1438.765625,
-                  "y": 517.5,
+                  "x": 1424.625,
+                  "y": 531.765625,
                   "w": 226.75,
                   "h": 18
                 }
@@ -4282,48 +4282,48 @@
                 "sb": {
                   "x": 0,
                   "y": 0,
-                  "w": 260,
+                  "w": 280,
                   "h": 1080
                 },
                 "main": {
-                  "x": 260,
+                  "x": 280,
                   "y": 0,
-                  "w": 1660,
+                  "w": 1640,
                   "h": 1080
                 },
                 "tc": {
-                  "x": 304,
-                  "y": 285.75,
-                  "w": 876.296875,
+                  "x": 320,
+                  "y": 290.875,
+                  "w": 836,
                   "h": 108
                 },
                 "fc": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 391.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 684,
+                  "h": 409.765625
                 },
                 "img": {
-                  "x": 1228.296875,
-                  "y": 144,
-                  "w": 647.703125,
-                  "h": 361.5
+                  "x": 1196,
+                  "y": 140,
+                  "w": 683.984375,
+                  "h": 381.765625
                 },
                 "title": {
-                  "x": 304,
-                  "y": 40,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 36,
+                  "w": 1560,
                   "h": 44
                 },
                 "subtitle": {
-                  "x": 304,
-                  "y": 94,
-                  "w": 1572,
+                  "x": 320,
+                  "y": 90,
+                  "w": 1560,
                   "h": 26
                 },
                 "caption": {
-                  "x": 1438.765625,
-                  "y": 517.5,
+                  "x": 1424.625,
+                  "y": 531.765625,
                   "w": 226.75,
                   "h": 18
                 }
@@ -4510,12 +4510,12 @@
         "screenshots": [
           {
             "index": 0,
-            "path": "/Volumes/SP AI 01_16/osworld-v2/suites/backend-verified-v21-103/.cache_98232/089/task089_fixed/slide1.png",
+            "path": "/Volumes/SP AI 01_16/osworld-v2/suites/backend-verified-v21-103/.cache_59927/089/task089_fixed/slide1.png",
             "content_correct": true
           },
           {
             "index": 1,
-            "path": "/Volumes/SP AI 01_16/osworld-v2/suites/backend-verified-v21-103/.cache_98232/089/task089_fixed/slide2.png",
+            "path": "/Volumes/SP AI 01_16/osworld-v2/suites/backend-verified-v21-103/.cache_59927/089/task089_fixed/slide2.png",
             "content_correct": true
           }
         ],
@@ -4529,7 +4529,7 @@
             "sidebar_layout": true,
             "sidebar_style": true,
             "main_position": true,
-            "proportions": true,
+            "proportions": false,
             "figure_contain": true,
             "figure_center": true,
             "active_style": true
@@ -4542,7 +4542,7 @@
             "sidebar_layout": true,
             "sidebar_style": true,
             "main_position": true,
-            "proportions": true,
+            "proportions": false,
             "figure_contain": true,
             "figure_center": true,
             "active_style": true
@@ -4555,7 +4555,7 @@
             "sidebar_layout": true,
             "sidebar_style": true,
             "main_position": true,
-            "proportions": true,
+            "proportions": false,
             "figure_contain": true,
             "figure_center": true,
             "active_style": true
@@ -4568,7 +4568,7 @@
             "sidebar_layout": true,
             "sidebar_style": true,
             "main_position": true,
-            "proportions": true,
+            "proportions": false,
             "figure_contain": true,
             "figure_center": true,
             "active_style": true
@@ -4581,7 +4581,7 @@
             "sidebar_layout": true,
             "sidebar_style": true,
             "main_position": true,
-            "proportions": true,
+            "proportions": false,
             "figure_contain": true,
             "figure_center": true,
             "active_style": true
@@ -4594,20 +4594,20 @@
             "sidebar_layout": true,
             "sidebar_style": true,
             "main_position": true,
-            "proportions": true,
+            "proportions": false,
             "figure_contain": true,
             "figure_center": true,
             "active_style": true
           }
         ],
-        "js_score": 0.12,
-        "css_score": 0.75,
-        "automatic_score": 0.92,
-        "visual_score": 0.025,
-        "visual_status": "slide1: fail; slide2: pass",
-        "score": 0.945
+        "js_score": 0.15,
+        "css_score": 0.63,
+        "automatic_score": 0.83,
+        "visual_score": 0.0,
+        "visual_status": "slide1: fail; slide2: fail",
+        "score": 0.83
       },
-      "evaluated_at": 1798431498.57335
+      "evaluated_at": 1798489009.6906219
     },
     {
       "benchmark": "osworld-v2.1",
@@ -4810,14 +4810,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "103",
-      "score": 0.9910500140533073,
+      "score": 0.9900543700794782,
       "strict_pass": false,
-      "steps": 28,
-      "action_count": 27,
+      "steps": 40,
+      "action_count": 39,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": {
-        "score": 0.9910500140533073,
+        "score": 0.9900543700794782,
         "partial_scores": {
           "artifact_integrity": {
             "score": 1.0,
@@ -4825,16 +4825,16 @@
             "description": "CAD file imported and contains a valid primary solid.",
             "evidence": {
               "candidate": {
-                "path": "/Volumes/SP AI 01_16/tmp/osworld-cad-103-ateee6m6/submission.step",
+                "path": "/Volumes/SP AI 01_16/tmp/osworld-cad-103-l37e49sm/submission.step",
                 "extension": ".step",
-                "file_size": 456665,
+                "file_size": 458701,
                 "solid_count": 1,
-                "sha256": "25f7d183d3757e0e38b2d49b8ff12a3f9d1a2051a8d443984f4175768e75049f"
+                "sha256": "a101ea35247b363bb27773113863ae6ce25c220c14eab0a5d9a72ecc5b86fcbc"
               }
             }
           },
           "global_reference_geometry": {
-            "score": 0.9821000281066146,
+            "score": 0.9801087401589564,
             "weight": 0.5,
             "description": "Overall geometric similarity to hidden reference.",
             "evidence": {
@@ -4843,7 +4843,7 @@
                 "candidate_bbox_lengths_sorted": [
                   160.0,
                   164.0,
-                  200.0000000000009
+                  200.0
                 ],
                 "reference_bbox_lengths_sorted": [
                   160.0,
@@ -4851,7 +4851,7 @@
                   200.00000000000023
                 ],
                 "volume_score": 1.0,
-                "volume_ratio_raw": 0.9997956910372945,
+                "volume_ratio_raw": 0.9997968092180881,
                 "face_count_score": 1.0,
                 "face_count_ratio_raw": 1.0,
                 "cylinder_count_score": 1.0,
@@ -4866,19 +4866,19 @@
                   1.0,
                   1.0
                 ],
-                "candidate_mesh_triangles": 30414,
+                "candidate_mesh_triangles": 30236,
                 "candidate_pca_eigenvalues": [
-                  3936.2667690526464,
-                  3072.740786831226,
-                  1256.204198790568
+                  3921.397135491554,
+                  3126.1552513567026,
+                  1276.2499961596257
                 ],
                 "candidate_sample_count": 20000,
-                "chamfer_mm": 1.6495263653671322,
+                "chamfer_mm": 1.7504163697920485,
                 "deflection_mm": 0.8,
-                "hausdorff_max_mm": 6.445900357449478,
-                "hausdorff_p95_mm": 3.128572626481547,
+                "hausdorff_max_mm": 5.842312591447359,
+                "hausdorff_p95_mm": 3.2036364207197927,
                 "nn_backend": "scipy.cKDTree",
-                "normal_consistency": 0.9510478125621775,
+                "normal_consistency": 0.9506655022565039,
                 "pose_normalization": "centered_principal_axes_sign_search",
                 "reference_mesh_triangles": 30462,
                 "reference_pca_eigenvalues": [
@@ -4888,13 +4888,13 @@
                 ],
                 "reference_sample_count": 20000,
                 "volume_iou_proxy_score": 1.0,
-                "volume_iou_proxy_raw": 0.9997956910372945,
+                "volume_iou_proxy_raw": 0.9997968092180881,
                 "chamfer_score": 1.0,
-                "hausdorff_p95_score": 0.9892856144598711,
-                "normal_score": 0.902095625124355,
-                "normal_consistency_raw": 0.9510478125621775,
+                "hausdorff_p95_score": 0.9830302982733506,
+                "normal_score": 0.9013310045130078,
+                "normal_consistency_raw": 0.9506655022565039,
                 "fallback_proxy_score": 1.0,
-                "score": 0.9821000281066146
+                "score": 0.9801087401589564
               },
               "accepted_end_hole_normalization": {
                 "area_tolerance_mm2": 0.020219584230658477,
@@ -4937,16 +4937,16 @@
                 },
                 "trials": [
                   {
-                    "area_error_mm2": 5.9108087710046675,
+                    "area_error_mm2": 6.117293448187411,
                     "sign": 1,
                     "valid": true,
-                    "volume_error_mm3": 20.610093143070117
+                    "volume_error_mm3": 19.545567421708256
                   },
                   {
-                    "area_error_mm2": 5.9108087710046675,
+                    "area_error_mm2": 6.117293448187411,
                     "sign": -1,
                     "valid": true,
-                    "volume_error_mm3": 20.610093143070117
+                    "volume_error_mm3": 19.545567421708256
                   }
                 ],
                 "volume_tolerance_mm3": 0.10717609321390317
@@ -5326,8 +5326,8 @@
                   "fail_at": 2.0,
                   "weight": 1.0,
                   "axis": "z",
-                  "actual": 200.0000000000009,
-                  "error": 9.094947017729282e-13,
+                  "actual": 200.0,
+                  "error": 0.0,
                   "score": 1.0,
                   "status": "matched_bbox_length_set"
                 },
@@ -5511,8 +5511,8 @@
                   "status": "matched",
                   "details": {
                     "areas_at_required_junctions": [
-                      605.3433885272955,
-                      605.3433883609089
+                      605.3435970459157,
+                      605.3435977729888
                     ],
                     "minimum_area_each": 450.0
                   }
@@ -5532,8 +5532,8 @@
                   "status": "matched",
                   "details": {
                     "areas_at_required_junctions": [
-                      460.8253744359426,
-                      460.82537449435927
+                      460.8253744928977,
+                      460.8253744979555
                     ],
                     "minimum_area_each": 350.0
                   }
@@ -5809,8 +5809,8 @@
                   "status": "matched",
                   "details": {
                     "areas_at_required_junctions": [
-                      460.8253744359426,
-                      460.82537449435927
+                      460.8253744928977,
+                      460.8253744979555
                     ],
                     "minimum_area_each": 350.0
                   }
@@ -5826,8 +5826,8 @@
                   "status": "matched",
                   "details": {
                     "areas_at_required_junctions": [
-                      605.3433885272955,
-                      605.3433883609089
+                      605.3435970459157,
+                      605.3435977729888
                     ],
                     "minimum_area_each": 450.0
                   }
@@ -5844,10 +5844,10 @@
         },
         "metrics": {
           "candidate": {
-            "area": 205406.17762201733,
+            "area": 205406.38410669437,
             "bbox": {
-              "x": 200.0000000000009,
-              "xmax": 100.0000000000009,
+              "x": 200.0,
+              "xmax": 100.0,
               "xmin": -100.0,
               "y": 160.0,
               "ymax": 160.0,
@@ -5859,7 +5859,7 @@
             "bbox_sorted": [
               160.0,
               164.0,
-              200.0000000000009
+              200.0
             ],
             "cone_count": 3,
             "cylinder_groups": [
@@ -5884,8 +5884,8 @@
               {
                 "axis": [
                   1.0,
-                  0.0,
-                  0.0
+                  -0.0,
+                  -0.0
                 ],
                 "count": 1,
                 "radius": 3.0
@@ -5983,128 +5983,6 @@
             ],
             "cylinder_instances": [
               {
-                "area": 848.2300164692998,
-                "axial_extent_mm": 180.0,
-                "axis": [
-                  1.0,
-                  0.0,
-                  0.0
-                ],
-                "axis_end_material": [
-                  false,
-                  false
-                ],
-                "axis_endpoints": [
-                  [
-                    -90.0,
-                    138.0,
-                    19.0
-                  ],
-                  [
-                    90.0,
-                    138.0,
-                    19.0
-                  ]
-                ],
-                "axis_key": [
-                  1.0,
-                  0.0,
-                  0.0
-                ],
-                "axis_point": [
-                  -90.0,
-                  138.0,
-                  19.0
-                ],
-                "bbox": {
-                  "x": 180.0,
-                  "xmax": 90.0,
-                  "xmin": -90.0,
-                  "y": 3.0000000000003126,
-                  "ymax": 138.0000000000003,
-                  "ymin": 135.0,
-                  "z": 3.000000000000309,
-                  "zmax": 19.00000000000031,
-                  "zmin": 16.0
-                },
-                "center": [
-                  -4.288906000090341e-15,
-                  136.09014068289738,
-                  17.090140682897182
-                ],
-                "full_circle": false,
-                "is_internal": true,
-                "normal_radial_dot": -1.0,
-                "radius": 3.0,
-                "source_face_count": 1,
-                "surface_center": [
-                  -90.0,
-                  138.0,
-                  19.0
-                ]
-              },
-              {
-                "area": 326.72563597336,
-                "axial_extent_mm": 16.0,
-                "axis": [
-                  0.0,
-                  0.0,
-                  1.0
-                ],
-                "axis_end_material": [
-                  false,
-                  false
-                ],
-                "axis_endpoints": [
-                  [
-                    -77.0,
-                    147.0,
-                    0.0
-                  ],
-                  [
-                    -77.0,
-                    147.0,
-                    16.0
-                  ]
-                ],
-                "axis_key": [
-                  0.0,
-                  0.0,
-                  1.0
-                ],
-                "axis_point": [
-                  -77.0,
-                  147.0,
-                  0.0
-                ],
-                "bbox": {
-                  "x": 13.0000000000027,
-                  "xmax": -76.9999999999973,
-                  "xmin": -90.0,
-                  "y": 13.000000000001336,
-                  "ymax": 160.0,
-                  "ymin": 146.99999999999866,
-                  "z": 16.0,
-                  "zmax": 16.0,
-                  "zmin": 0.0
-                },
-                "center": [
-                  -85.27605704077887,
-                  155.27605704077803,
-                  8.0
-                ],
-                "full_circle": false,
-                "is_internal": false,
-                "normal_radial_dot": 1.0,
-                "radius": 13.0,
-                "source_face_count": 1,
-                "surface_center": [
-                  -77.0,
-                  147.0,
-                  0.0
-                ]
-              },
-              {
                 "area": 326.72563597335994,
                 "axial_extent_mm": 16.0,
                 "axis": [
@@ -6119,12 +5997,12 @@
                 "axis_endpoints": [
                   [
                     -77.0,
-                    13.0,
+                    147.0,
                     0.0
                   ],
                   [
                     -77.0,
-                    13.0,
+                    147.0,
                     16.0
                   ]
                 ],
@@ -6135,95 +6013,34 @@
                 ],
                 "axis_point": [
                   -77.0,
-                  13.0,
+                  147.0,
                   0.0
                 ],
                 "bbox": {
-                  "x": 13.0,
-                  "xmax": -77.0,
+                  "x": 13.000000000001336,
+                  "xmax": -76.99999999999866,
                   "xmin": -90.0,
-                  "y": 13.000000000001341,
-                  "ymax": 13.000000000001341,
-                  "ymin": 0.0,
+                  "y": 13.000000000001336,
+                  "ymax": 160.0,
+                  "ymin": 146.99999999999866,
                   "z": 16.0,
                   "zmax": 16.0,
                   "zmin": 0.0
                 },
                 "center": [
-                  -85.27605704077887,
-                  4.723942959221987,
+                  -85.27605704077801,
+                  155.27605704077888,
                   8.0
                 ],
                 "full_circle": false,
                 "is_internal": false,
-                "normal_radial_dot": 0.9999999999999999,
+                "normal_radial_dot": 1.0,
                 "radius": 13.0,
                 "source_face_count": 1,
                 "surface_center": [
                   -77.0,
-                  13.0,
+                  147.0,
                   0.0
-                ]
-              },
-              {
-                "area": 29548.48343067639,
-                "axial_extent_mm": 200.0,
-                "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
-                ],
-                "axis_end_material": [
-                  false,
-                  false
-                ],
-                "axis_endpoints": [
-                  [
-                    100.0,
-                    105.0,
-                    130.0
-                  ],
-                  [
-                    -100.0,
-                    105.0,
-                    130.0
-                  ]
-                ],
-                "axis_key": [
-                  1.0,
-                  0.0,
-                  0.0
-                ],
-                "axis_point": [
-                  -100.0,
-                  105.0,
-                  130.0
-                ],
-                "bbox": {
-                  "x": 200.0,
-                  "xmax": 100.0,
-                  "xmin": -100.0,
-                  "y": 60.0,
-                  "ymax": 135.0,
-                  "ymin": 75.0,
-                  "z": 60.0,
-                  "zmax": 160.0,
-                  "zmin": 100.0
-                },
-                "center": [
-                  -4.266140827491327e-06,
-                  102.0938671640541,
-                  133.18738690110996
-                ],
-                "full_circle": false,
-                "is_internal": false,
-                "normal_radial_dot": 1.0,
-                "radius": 30.0,
-                "source_face_count": 1,
-                "surface_center": [
-                  -100.0,
-                  105.0,
-                  130.0
                 ]
               },
               {
@@ -6288,12 +6105,73 @@
                 ]
               },
               {
+                "area": 848.2300164692999,
+                "axial_extent_mm": 180.0,
+                "axis": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "axis_end_material": [
+                  false,
+                  false
+                ],
+                "axis_endpoints": [
+                  [
+                    90.0,
+                    138.0,
+                    19.0
+                  ],
+                  [
+                    -90.0,
+                    138.0,
+                    19.0
+                  ]
+                ],
+                "axis_key": [
+                  1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "axis_point": [
+                  90.0,
+                  138.0,
+                  19.0
+                ],
+                "bbox": {
+                  "x": 180.0,
+                  "xmax": 90.0,
+                  "xmin": -90.0,
+                  "y": 3.0,
+                  "ymax": 138.0,
+                  "ymin": 135.0,
+                  "z": 3.000000000000309,
+                  "zmax": 19.00000000000031,
+                  "zmin": 16.0
+                },
+                "center": [
+                  6.596706005997971e-16,
+                  136.0901406828972,
+                  17.09014068289738
+                ],
+                "full_circle": false,
+                "is_internal": true,
+                "normal_radial_dot": -1.0,
+                "radius": 3.0,
+                "source_face_count": 1,
+                "surface_center": [
+                  90.0,
+                  138.0,
+                  19.0
+                ]
+              },
+              {
                 "area": 339.29200658772015,
                 "axial_extent_mm": 6.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -6303,12 +6181,12 @@
                   [
                     -77.0,
                     147.0,
-                    16.0
+                    10.0
                   ],
                   [
                     -77.0,
                     147.0,
-                    10.0
+                    16.0
                   ]
                 ],
                 "axis_key": [
@@ -6352,9 +6230,9 @@
                 "area": 301.59289474464,
                 "axial_extent_mm": 16.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -6364,12 +6242,12 @@
                   [
                     57.0,
                     147.0,
-                    16.0
+                    0.0
                   ],
                   [
                     57.0,
                     147.0,
-                    0.0
+                    16.0
                   ]
                 ],
                 "axis_key": [
@@ -6380,7 +6258,7 @@
                 "axis_point": [
                   57.0,
                   147.0,
-                  -1.0
+                  -2.0
                 ],
                 "bbox": {
                   "x": 6.0,
@@ -6396,7 +6274,7 @@
                 "center": [
                   57.00000000000019,
                   147.0,
-                  7.999999999999998
+                  8.0
                 ],
                 "full_circle": true,
                 "is_internal": true,
@@ -6406,16 +6284,16 @@
                 "surface_center": [
                   57.0,
                   147.0,
-                  -1.0
+                  -2.0
                 ]
               },
               {
                 "area": 339.29200658772015,
                 "axial_extent_mm": 6.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -6425,12 +6303,12 @@
                   [
                     77.0,
                     147.0,
-                    16.0
+                    10.0
                   ],
                   [
                     77.0,
                     147.0,
-                    10.0
+                    16.0
                   ]
                 ],
                 "axis_key": [
@@ -6471,6 +6349,67 @@
                 ]
               },
               {
+                "area": 326.72563597336006,
+                "axial_extent_mm": 16.0,
+                "axis": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_end_material": [
+                  false,
+                  false
+                ],
+                "axis_endpoints": [
+                  [
+                    -77.0,
+                    13.0,
+                    0.0
+                  ],
+                  [
+                    -77.0,
+                    13.0,
+                    16.0
+                  ]
+                ],
+                "axis_key": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_point": [
+                  -77.0,
+                  13.0,
+                  0.0
+                ],
+                "bbox": {
+                  "x": 13.000000000001336,
+                  "xmax": -76.99999999999866,
+                  "xmin": -90.0,
+                  "y": 13.000000000004032,
+                  "ymax": 13.000000000004032,
+                  "ymin": 0.0,
+                  "z": 16.0,
+                  "zmax": 16.0,
+                  "zmin": 0.0
+                },
+                "center": [
+                  -85.27605704077801,
+                  4.723942959221132,
+                  8.0
+                ],
+                "full_circle": false,
+                "is_internal": false,
+                "normal_radial_dot": 1.0000000000000002,
+                "radius": 13.0,
+                "source_face_count": 1,
+                "surface_center": [
+                  -77.0,
+                  13.0,
+                  0.0
+                ]
+              },
+              {
                 "area": 326.72563597335994,
                 "axial_extent_mm": 16.0,
                 "axis": [
@@ -6505,24 +6444,24 @@
                   0.0
                 ],
                 "bbox": {
-                  "x": 13.0,
+                  "x": 13.000000000001336,
                   "xmax": 90.0,
-                  "xmin": 77.0,
-                  "y": 13.000000000001345,
-                  "ymax": 13.000000000001345,
+                  "xmin": 76.99999999999866,
+                  "y": 13.000000000004038,
+                  "ymax": 13.000000000004038,
                   "ymin": 0.0,
                   "z": 16.0,
                   "zmax": 16.0,
                   "zmin": 0.0
                 },
                 "center": [
-                  85.27605704077887,
-                  4.723942959221986,
+                  85.27605704077801,
+                  4.723942959221131,
                   8.0
                 ],
                 "full_circle": false,
                 "is_internal": false,
-                "normal_radial_dot": 0.9999999999999999,
+                "normal_radial_dot": 1.0,
                 "radius": 13.0,
                 "source_face_count": 1,
                 "surface_center": [
@@ -6532,12 +6471,73 @@
                 ]
               },
               {
-                "area": 345.57519189485447,
+                "area": 29548.685405802935,
+                "axial_extent_mm": 200.0,
+                "axis": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "axis_end_material": [
+                  false,
+                  false
+                ],
+                "axis_endpoints": [
+                  [
+                    -100.0,
+                    105.0,
+                    130.0
+                  ],
+                  [
+                    100.0,
+                    105.0,
+                    130.0
+                  ]
+                ],
+                "axis_key": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "axis_point": [
+                  -100.0,
+                  105.0,
+                  130.0
+                ],
+                "bbox": {
+                  "x": 200.0,
+                  "xmax": 100.0,
+                  "xmin": -100.0,
+                  "y": 60.0,
+                  "ymax": 135.0,
+                  "ymin": 75.0,
+                  "z": 60.0,
+                  "zmax": 160.0,
+                  "zmin": 100.0
+                },
+                "center": [
+                  -5.7605408994909624e-05,
+                  102.09392148738411,
+                  133.18732808517558
+                ],
+                "full_circle": false,
+                "is_internal": false,
+                "normal_radial_dot": 1.0,
+                "radius": 30.0,
+                "source_face_count": 1,
+                "surface_center": [
+                  -100.0,
+                  105.0,
+                  130.0
+                ]
+              },
+              {
+                "area": 345.5751918949,
                 "axial_extent_mm": 10.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -6547,12 +6547,12 @@
                   [
                     -65.0,
                     13.0,
-                    10.0
+                    0.0
                   ],
                   [
                     -65.0,
                     13.0,
-                    0.0
+                    10.0
                   ]
                 ],
                 "axis_key": [
@@ -6563,7 +6563,7 @@
                 "axis_point": [
                   -65.0,
                   13.0,
-                  -1.0
+                  -2.0
                 ],
                 "bbox": {
                   "x": 11.0,
@@ -6577,7 +6577,7 @@
                   "zmin": 0.0
                 },
                 "center": [
-                  -65.00000000000037,
+                  -64.99999999999964,
                   13.0,
                   5.0
                 ],
@@ -6589,16 +6589,16 @@
                 "surface_center": [
                   -65.0,
                   13.0,
-                  -1.0
+                  -2.0
                 ]
               },
               {
                 "area": 301.59289474464,
                 "axial_extent_mm": 16.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -6608,12 +6608,12 @@
                   [
                     -45.0,
                     13.0,
-                    16.0
+                    0.0
                   ],
                   [
                     -45.0,
                     13.0,
-                    0.0
+                    16.0
                   ]
                 ],
                 "axis_key": [
@@ -6624,7 +6624,7 @@
                 "axis_point": [
                   -45.0,
                   13.0,
-                  -1.0
+                  -2.0
                 ],
                 "bbox": {
                   "x": 6.0,
@@ -6640,7 +6640,7 @@
                 "center": [
                   -44.9999999999998,
                   13.0,
-                  7.999999999999998
+                  8.0
                 ],
                 "full_circle": true,
                 "is_internal": true,
@@ -6650,16 +6650,16 @@
                 "surface_center": [
                   -45.0,
                   13.0,
-                  -1.0
+                  -2.0
                 ]
               },
               {
-                "area": 345.57519189485447,
+                "area": 345.5751918949,
                 "axial_extent_mm": 10.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -6669,12 +6669,12 @@
                   [
                     65.0,
                     13.0,
-                    10.0
+                    0.0
                   ],
                   [
                     65.0,
                     13.0,
-                    0.0
+                    10.0
                   ]
                 ],
                 "axis_key": [
@@ -6685,7 +6685,7 @@
                 "axis_point": [
                   65.0,
                   13.0,
-                  -1.0
+                  -2.0
                 ],
                 "bbox": {
                   "x": 11.0,
@@ -6699,7 +6699,7 @@
                   "zmin": 0.0
                 },
                 "center": [
-                  64.99999999999963,
+                  65.00000000000036,
                   13.0,
                   5.0
                 ],
@@ -6711,16 +6711,16 @@
                 "surface_center": [
                   65.0,
                   13.0,
-                  -1.0
+                  -2.0
                 ]
               },
               {
-                "area": 345.57519189485447,
+                "area": 345.5751918949,
                 "axial_extent_mm": 10.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -6730,12 +6730,12 @@
                   [
                     -77.0,
                     147.0,
-                    10.0
+                    0.0
                   ],
                   [
                     -77.0,
                     147.0,
-                    0.0
+                    10.0
                   ]
                 ],
                 "axis_key": [
@@ -6746,7 +6746,7 @@
                 "axis_point": [
                   -77.0,
                   147.0,
-                  -1.0
+                  -2.0
                 ],
                 "bbox": {
                   "x": 11.0,
@@ -6760,7 +6760,7 @@
                   "zmin": 0.0
                 },
                 "center": [
-                  -77.00000000000036,
+                  -76.99999999999964,
                   147.0,
                   5.0
                 ],
@@ -6772,16 +6772,16 @@
                 "surface_center": [
                   -77.0,
                   147.0,
-                  -1.0
+                  -2.0
                 ]
               },
               {
-                "area": 345.57519189485447,
+                "area": 345.5751918949,
                 "axial_extent_mm": 10.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -6791,12 +6791,12 @@
                   [
                     77.0,
                     147.0,
-                    10.0
+                    0.0
                   ],
                   [
                     77.0,
                     147.0,
-                    0.0
+                    10.0
                   ]
                 ],
                 "axis_key": [
@@ -6807,7 +6807,7 @@
                 "axis_point": [
                   77.0,
                   147.0,
-                  -1.0
+                  -2.0
                 ],
                 "bbox": {
                   "x": 11.0,
@@ -6821,7 +6821,7 @@
                   "zmin": 0.0
                 },
                 "center": [
-                  76.99999999999964,
+                  77.00000000000036,
                   147.0,
                   5.0
                 ],
@@ -6833,78 +6833,17 @@
                 "surface_center": [
                   77.0,
                   147.0,
-                  -1.0
+                  -2.0
                 ]
               },
               {
-                "area": 228.23872332310313,
+                "area": 276.4601535158836,
                 "axial_extent_mm": 4.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
-                ],
-                "axis_end_material": [
-                  false,
-                  false
-                ],
-                "axis_endpoints": [
-                  [
-                    80.0,
-                    105.0,
-                    164.0
-                  ],
-                  [
-                    80.0,
-                    105.0,
-                    160.0
-                  ]
-                ],
-                "axis_key": [
                   0.0,
                   0.0,
                   1.0
                 ],
-                "axis_point": [
-                  80.0,
-                  105.0,
-                  148.0
-                ],
-                "bbox": {
-                  "x": 16.0,
-                  "xmax": 88.0,
-                  "xmin": 72.0,
-                  "y": 16.0,
-                  "ymax": 113.0,
-                  "ymin": 97.0,
-                  "z": 5.08721406139,
-                  "zmax": 164.0,
-                  "zmin": 158.91278593861
-                },
-                "center": [
-                  80.0000017715411,
-                  104.99999996287498,
-                  161.71342587197063
-                ],
-                "full_circle": false,
-                "is_internal": false,
-                "normal_radial_dot": 1.0,
-                "radius": 8.0,
-                "source_face_count": 1,
-                "surface_center": [
-                  80.0,
-                  105.0,
-                  148.0
-                ]
-              },
-              {
-                "area": 170.25674109731142,
-                "axial_extent_mm": 9.0,
-                "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
-                ],
                 "axis_end_material": [
                   false,
                   false
@@ -6913,12 +6852,12 @@
                   [
                     0.0,
                     105.0,
-                    160.0
+                    5.0
                   ],
                   [
                     0.0,
                     105.0,
-                    151.0
+                    9.0
                   ]
                 ],
                 "axis_key": [
@@ -6929,103 +6868,42 @@
                 "axis_point": [
                   0.0,
                   105.0,
-                  95.0
+                  3.0
                 ],
                 "bbox": {
-                  "x": 6.0,
-                  "xmax": 3.0,
-                  "xmin": -3.0,
-                  "y": 6.0,
-                  "ymax": 108.0,
-                  "ymin": 102.0,
-                  "z": 9.222668966770016,
-                  "zmax": 160.00313852306,
-                  "zmin": 150.78046955628997
+                  "x": 22.0,
+                  "xmax": 11.0,
+                  "xmin": -11.0,
+                  "y": 22.0,
+                  "ymax": 116.0,
+                  "ymin": 94.0,
+                  "z": 4.0,
+                  "zmax": 9.0,
+                  "zmin": 5.0
                 },
                 "center": [
-                  -1.5992500164152545e-06,
-                  105.00000500803111,
-                  155.40847764872186
+                  -7.229772336359019e-13,
+                  105.0,
+                  7.0
                 ],
-                "full_circle": false,
+                "full_circle": true,
                 "is_internal": true,
                 "normal_radial_dot": -1.0,
-                "radius": 3.0,
+                "radius": 11.0,
                 "source_face_count": 1,
                 "surface_center": [
                   0.0,
                   105.0,
-                  95.0
+                  3.0
                 ]
               },
               {
-                "area": 170.25683487254335,
-                "axial_extent_mm": 9.0,
+                "area": 228.2421104413167,
+                "axial_extent_mm": 4.388846773789993,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
-                ],
-                "axis_end_material": [
-                  false,
-                  false
-                ],
-                "axis_endpoints": [
-                  [
-                    0.0,
-                    105.0,
-                    109.0
-                  ],
-                  [
-                    0.0,
-                    105.0,
-                    100.0
-                  ]
-                ],
-                "axis_key": [
                   0.0,
                   0.0,
                   1.0
-                ],
-                "axis_point": [
-                  0.0,
-                  105.0,
-                  95.0
-                ],
-                "bbox": {
-                  "x": 6.0,
-                  "xmax": 3.0,
-                  "xmin": -3.0,
-                  "y": 6.0,
-                  "ymax": 108.0,
-                  "ymin": 102.0,
-                  "z": 9.222668967955997,
-                  "zmax": 109.2195304437,
-                  "zmin": 99.996861475744
-                },
-                "center": [
-                  -2.123047258439925e-06,
-                  105.00000500807425,
-                  104.59152480061077
-                ],
-                "full_circle": false,
-                "is_internal": true,
-                "normal_radial_dot": -1.0,
-                "radius": 3.0,
-                "source_face_count": 1,
-                "surface_center": [
-                  0.0,
-                  105.0,
-                  95.0
-                ]
-              },
-              {
-                "area": 228.23872328550567,
-                "axial_extent_mm": 4.0,
-                "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -7035,12 +6913,12 @@
                   [
                     -80.0,
                     105.0,
-                    164.0
+                    159.61115322621
                   ],
                   [
                     -80.0,
                     105.0,
-                    160.0
+                    164.0
                   ]
                 ],
                 "axis_key": [
@@ -7051,7 +6929,7 @@
                 "axis_point": [
                   -80.0,
                   105.0,
-                  148.0
+                  130.0
                 ],
                 "bbox": {
                   "x": 16.0,
@@ -7060,28 +6938,211 @@
                   "y": 16.0,
                   "ymax": 113.0,
                   "ymin": 97.0,
-                  "z": 5.08721406139,
+                  "z": 5.087006442779995,
                   "zmax": 164.0,
-                  "zmin": 158.91278593861
+                  "zmin": 158.91299355722
                 },
                 "center": [
-                  -79.99999822814712,
-                  104.99999996300276,
-                  161.71342587240738
+                  -80.00002219782372,
+                  105.00003233879951,
+                  161.71339119592835
                 ],
                 "full_circle": false,
                 "is_internal": false,
-                "normal_radial_dot": 1.0,
+                "normal_radial_dot": 1.0000000000000002,
                 "radius": 8.0,
                 "source_face_count": 1,
                 "surface_center": [
                   -80.0,
                   105.0,
-                  148.0
+                  130.0
                 ]
               },
               {
-                "area": 282.7433388230999,
+                "area": 170.25798229246914,
+                "axial_extent_mm": 9.023377750690003,
+                "axis": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_end_material": [
+                  false,
+                  false
+                ],
+                "axis_endpoints": [
+                  [
+                    0.0,
+                    105.0,
+                    100.05437647833
+                  ],
+                  [
+                    0.0,
+                    105.0,
+                    109.07775422902
+                  ]
+                ],
+                "axis_key": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_point": [
+                  0.0,
+                  105.0,
+                  95.0
+                ],
+                "bbox": {
+                  "x": 6.000000000000001,
+                  "xmax": 3.0000000000000004,
+                  "xmin": -3.0000000000000004,
+                  "y": 6.0,
+                  "ymax": 108.0,
+                  "ymin": 102.0,
+                  "z": 9.227121955013999,
+                  "zmax": 109.221226925419,
+                  "zmin": 99.994104970405
+                },
+                "center": [
+                  -4.082448655573501e-06,
+                  105.00001153977598,
+                  104.59151946033039
+                ],
+                "full_circle": false,
+                "is_internal": true,
+                "normal_radial_dot": -0.9999999999999999,
+                "radius": 3.0,
+                "source_face_count": 1,
+                "surface_center": [
+                  0.0,
+                  105.0,
+                  95.0
+                ]
+              },
+              {
+                "area": 170.25609750463778,
+                "axial_extent_mm": 9.023377750690003,
+                "axis": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_end_material": [
+                  false,
+                  false
+                ],
+                "axis_endpoints": [
+                  [
+                    0.0,
+                    105.0,
+                    150.92224577097
+                  ],
+                  [
+                    0.0,
+                    105.0,
+                    159.94562352166
+                  ]
+                ],
+                "axis_key": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_point": [
+                  0.0,
+                  105.0,
+                  95.0
+                ],
+                "bbox": {
+                  "x": 6.000000000000001,
+                  "xmax": 3.0000000000000004,
+                  "xmin": -3.0000000000000004,
+                  "y": 6.0,
+                  "ymax": 108.0,
+                  "ymin": 102.0,
+                  "z": 9.227121954926986,
+                  "zmax": 160.005895029508,
+                  "zmin": 150.778773074581
+                },
+                "center": [
+                  3.549640328781578e-06,
+                  104.9999888322849,
+                  155.40848934445685
+                ],
+                "full_circle": false,
+                "is_internal": true,
+                "normal_radial_dot": -0.9999999999999999,
+                "radius": 3.0,
+                "source_face_count": 1,
+                "surface_center": [
+                  0.0,
+                  105.0,
+                  95.0
+                ]
+              },
+              {
+                "area": 228.24211003316051,
+                "axial_extent_mm": 4.388846773789993,
+                "axis": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_end_material": [
+                  false,
+                  false
+                ],
+                "axis_endpoints": [
+                  [
+                    80.0,
+                    105.0,
+                    159.61115322621
+                  ],
+                  [
+                    80.0,
+                    105.0,
+                    164.0
+                  ]
+                ],
+                "axis_key": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_point": [
+                  80.0,
+                  105.0,
+                  130.0
+                ],
+                "bbox": {
+                  "x": 16.0,
+                  "xmax": 88.0,
+                  "xmin": 72.0,
+                  "y": 16.0,
+                  "ymax": 113.0,
+                  "ymin": 97.0,
+                  "z": 5.087006442787015,
+                  "zmax": 164.0,
+                  "zmin": 158.91299355721299
+                },
+                "center": [
+                  79.99997780386974,
+                  105.00003233937365,
+                  161.71339119954825
+                ],
+                "full_circle": false,
+                "is_internal": false,
+                "normal_radial_dot": 1.0000000000000002,
+                "radius": 8.0,
+                "source_face_count": 1,
+                "surface_center": [
+                  80.0,
+                  105.0,
+                  130.0
+                ]
+              },
+              {
+                "area": 282.7433388231,
                 "axial_extent_mm": 10.0,
                 "axis": [
                   0.0,
@@ -7112,37 +7173,37 @@
                 "axis_point": [
                   -7.0,
                   105.0,
-                  16.0
+                  12.0
                 ],
                 "bbox": {
-                  "x": 17.999999999999996,
-                  "xmax": -7.000000000000004,
+                  "x": 18.000000000001847,
+                  "xmax": -6.999999999998151,
                   "xmin": -25.0,
-                  "y": 18.00000000000186,
-                  "ymax": 105.00000000000186,
+                  "y": 18.000000000005585,
+                  "ymax": 105.00000000000558,
                   "ymin": 87.0,
                   "z": 10.0,
                   "zmax": 26.0,
                   "zmin": 16.0
                 },
                 "center": [
-                  -18.459155902616896,
-                  93.5408440973843,
+                  -18.45915590261571,
+                  93.5408440973831,
                   21.0
                 ],
                 "full_circle": false,
                 "is_internal": false,
-                "normal_radial_dot": 0.9999999999999999,
+                "normal_radial_dot": 1.0,
                 "radius": 18.0,
                 "source_face_count": 1,
                 "surface_center": [
                   -7.0,
                   105.0,
-                  16.0
+                  12.0
                 ]
               },
               {
-                "area": 282.7433388231001,
+                "area": 282.7433388231,
                 "axial_extent_mm": 10.0,
                 "axis": [
                   0.0,
@@ -7173,42 +7234,42 @@
                 "axis_point": [
                   7.0,
                   105.0,
-                  16.0
+                  12.0
                 ],
                 "bbox": {
-                  "x": 18.0,
+                  "x": 18.000000000007454,
                   "xmax": 25.0,
-                  "xmin": 7.0,
-                  "y": 18.00000000000186,
-                  "ymax": 105.00000000000186,
+                  "xmin": 6.999999999992546,
+                  "y": 18.000000000005585,
+                  "ymax": 105.00000000000558,
                   "ymin": 87.0,
                   "z": 10.0,
                   "zmax": 26.0,
                   "zmin": 16.0
                 },
                 "center": [
-                  18.459155902616896,
-                  93.5408440973843,
+                  18.45915590261571,
+                  93.5408440973831,
                   21.0
                 ],
                 "full_circle": false,
                 "is_internal": false,
-                "normal_radial_dot": 0.9999999999999999,
+                "normal_radial_dot": 1.0,
                 "radius": 18.0,
                 "source_face_count": 1,
                 "surface_center": [
                   7.0,
                   105.0,
-                  16.0
+                  12.0
                 ]
               },
               {
                 "area": 339.29200658772015,
                 "axial_extent_mm": 6.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -7218,12 +7279,12 @@
                   [
                     -65.0,
                     13.0,
-                    16.0
+                    10.0
                   ],
                   [
                     -65.0,
                     13.0,
-                    10.0
+                    16.0
                   ]
                 ],
                 "axis_key": [
@@ -7267,9 +7328,9 @@
                 "area": 339.29200658772015,
                 "axial_extent_mm": 6.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  0.0,
+                  0.0,
+                  1.0
                 ],
                 "axis_end_material": [
                   false,
@@ -7279,12 +7340,12 @@
                   [
                     65.0,
                     13.0,
-                    16.0
+                    10.0
                   ],
                   [
                     65.0,
                     13.0,
-                    10.0
+                    16.0
                   ]
                 ],
                 "axis_key": [
@@ -7325,269 +7386,25 @@
                 ]
               },
               {
-                "area": 400.553063332725,
+                "area": 400.55306333267225,
                 "axial_extent_mm": 15.0,
                 "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
+                  1.0,
+                  0.0,
+                  0.0
                 ],
                 "axis_end_material": [
                   false,
                   true
                 ],
                 "axis_endpoints": [
-                  [
-                    100.0,
-                    121.97056274847,
-                    113.02943725152
-                  ],
-                  [
-                    85.0,
-                    121.97056274847,
-                    113.02943725152
-                  ]
-                ],
-                "axis_key": [
-                  1.0,
-                  0.0,
-                  0.0
-                ],
-                "axis_point": [
-                  85.0,
-                  121.97056274847,
-                  113.02943725152
-                ],
-                "bbox": {
-                  "x": 15.0,
-                  "xmax": 100.0,
-                  "xmin": 85.0,
-                  "y": 8.5,
-                  "ymax": 126.22056274847,
-                  "ymin": 117.72056274847,
-                  "z": 8.5,
-                  "zmax": 117.27943725152,
-                  "zmin": 108.77943725152
-                },
-                "center": [
-                  92.5,
-                  121.97056274847029,
-                  113.02943725151998
-                ],
-                "full_circle": true,
-                "is_internal": true,
-                "normal_radial_dot": -1.0,
-                "radius": 4.25,
-                "source_face_count": 1,
-                "surface_center": [
-                  85.0,
-                  121.97056274847,
-                  113.02943725152
-                ]
-              },
-              {
-                "area": 400.553063332725,
-                "axial_extent_mm": 15.0,
-                "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
-                ],
-                "axis_end_material": [
-                  false,
-                  true
-                ],
-                "axis_endpoints": [
-                  [
-                    100.0,
-                    121.97056274847,
-                    146.97056274847
-                  ],
-                  [
-                    85.0,
-                    121.97056274847,
-                    146.97056274847
-                  ]
-                ],
-                "axis_key": [
-                  1.0,
-                  0.0,
-                  0.0
-                ],
-                "axis_point": [
-                  85.0,
-                  121.97056274847,
-                  146.97056274847
-                ],
-                "bbox": {
-                  "x": 15.0,
-                  "xmax": 100.0,
-                  "xmin": 85.0,
-                  "y": 8.5,
-                  "ymax": 126.22056274847,
-                  "ymin": 117.72056274847,
-                  "z": 8.5,
-                  "zmax": 151.22056274847,
-                  "zmin": 142.72056274847
-                },
-                "center": [
-                  92.5,
-                  121.97056274847029,
-                  146.97056274847
-                ],
-                "full_circle": true,
-                "is_internal": true,
-                "normal_radial_dot": -1.0,
-                "radius": 4.25,
-                "source_face_count": 1,
-                "surface_center": [
-                  85.0,
-                  121.97056274847,
-                  146.97056274847
-                ]
-              },
-              {
-                "area": 400.553063332725,
-                "axial_extent_mm": 15.0,
-                "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
-                ],
-                "axis_end_material": [
-                  false,
-                  true
-                ],
-                "axis_endpoints": [
-                  [
-                    100.0,
-                    88.029437251523,
-                    113.02943725152
-                  ],
-                  [
-                    85.0,
-                    88.029437251523,
-                    113.02943725152
-                  ]
-                ],
-                "axis_key": [
-                  1.0,
-                  0.0,
-                  0.0
-                ],
-                "axis_point": [
-                  85.0,
-                  88.029437251523,
-                  113.02943725152
-                ],
-                "bbox": {
-                  "x": 15.0,
-                  "xmax": 100.0,
-                  "xmin": 85.0,
-                  "y": 8.5,
-                  "ymax": 92.279437251523,
-                  "ymin": 83.779437251523,
-                  "z": 8.5,
-                  "zmax": 117.27943725152,
-                  "zmin": 108.77943725152
-                },
-                "center": [
-                  92.5,
-                  88.02943725152328,
-                  113.02943725151998
-                ],
-                "full_circle": true,
-                "is_internal": true,
-                "normal_radial_dot": -1.0,
-                "radius": 4.25,
-                "source_face_count": 1,
-                "surface_center": [
-                  85.0,
-                  88.029437251523,
-                  113.02943725152
-                ]
-              },
-              {
-                "area": 400.553063332725,
-                "axial_extent_mm": 15.0,
-                "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
-                ],
-                "axis_end_material": [
-                  false,
-                  true
-                ],
-                "axis_endpoints": [
-                  [
-                    100.0,
-                    88.029437251523,
-                    146.97056274847
-                  ],
-                  [
-                    85.0,
-                    88.029437251523,
-                    146.97056274847
-                  ]
-                ],
-                "axis_key": [
-                  1.0,
-                  0.0,
-                  0.0
-                ],
-                "axis_point": [
-                  85.0,
-                  88.029437251523,
-                  146.97056274847
-                ],
-                "bbox": {
-                  "x": 15.0,
-                  "xmax": 100.0,
-                  "xmin": 85.0,
-                  "y": 8.5,
-                  "ymax": 92.279437251523,
-                  "ymin": 83.779437251523,
-                  "z": 8.5,
-                  "zmax": 151.22056274847,
-                  "zmin": 142.72056274847
-                },
-                "center": [
-                  92.5,
-                  88.02943725152328,
-                  146.97056274847
-                ],
-                "full_circle": true,
-                "is_internal": true,
-                "normal_radial_dot": -1.0,
-                "radius": 4.25,
-                "source_face_count": 1,
-                "surface_center": [
-                  85.0,
-                  88.029437251523,
-                  146.97056274847
-                ]
-              },
-              {
-                "area": 400.553063332725,
-                "axial_extent_mm": 15.0,
-                "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
-                ],
-                "axis_end_material": [
-                  true,
-                  false
-                ],
-                "axis_endpoints": [
-                  [
-                    -85.0,
-                    121.97056274847,
-                    113.02943725152
-                  ],
                   [
                     -100.0,
+                    121.97056274847,
+                    113.02943725152
+                  ],
+                  [
+                    -85.0,
                     121.97056274847,
                     113.02943725152
                   ]
@@ -7614,9 +7431,9 @@
                   "zmin": 108.77943725152
                 },
                 "center": [
-                  -92.5,
-                  121.97056274847029,
-                  113.02943725151998
+                  -92.50000000000001,
+                  121.97056274847,
+                  113.02943725151971
                 ],
                 "full_circle": true,
                 "is_internal": true,
@@ -7630,25 +7447,25 @@
                 ]
               },
               {
-                "area": 400.553063332725,
+                "area": 400.55306333267225,
                 "axial_extent_mm": 15.0,
                 "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
+                  1.0,
+                  0.0,
+                  0.0
                 ],
                 "axis_end_material": [
-                  true,
-                  false
+                  false,
+                  true
                 ],
                 "axis_endpoints": [
                   [
-                    -85.0,
+                    -100.0,
                     121.97056274847,
                     146.97056274847
                   ],
                   [
-                    -100.0,
+                    -85.0,
                     121.97056274847,
                     146.97056274847
                   ]
@@ -7675,9 +7492,9 @@
                   "zmin": 142.72056274847
                 },
                 "center": [
-                  -92.5,
-                  121.97056274847029,
-                  146.97056274847
+                  -92.50000000000001,
+                  121.97056274847,
+                  146.97056274846972
                 ],
                 "full_circle": true,
                 "is_internal": true,
@@ -7691,25 +7508,25 @@
                 ]
               },
               {
-                "area": 400.553063332725,
+                "area": 400.55306333267225,
                 "axial_extent_mm": 15.0,
                 "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
+                  1.0,
+                  0.0,
+                  0.0
                 ],
                 "axis_end_material": [
-                  true,
-                  false
+                  false,
+                  true
                 ],
                 "axis_endpoints": [
                   [
-                    -85.0,
+                    -100.0,
                     88.029437251523,
                     113.02943725152
                   ],
                   [
-                    -100.0,
+                    -85.0,
                     88.029437251523,
                     113.02943725152
                   ]
@@ -7736,9 +7553,9 @@
                   "zmin": 108.77943725152
                 },
                 "center": [
-                  -92.5,
-                  88.02943725152328,
-                  113.02943725151998
+                  -92.50000000000001,
+                  88.02943725152302,
+                  113.02943725151971
                 ],
                 "full_circle": true,
                 "is_internal": true,
@@ -7752,25 +7569,25 @@
                 ]
               },
               {
-                "area": 400.553063332725,
+                "area": 400.55306333267225,
                 "axial_extent_mm": 15.0,
                 "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
+                  1.0,
+                  0.0,
+                  0.0
                 ],
                 "axis_end_material": [
-                  true,
-                  false
+                  false,
+                  true
                 ],
                 "axis_endpoints": [
                   [
-                    -85.0,
+                    -100.0,
                     88.029437251523,
                     146.97056274847
                   ],
                   [
-                    -100.0,
+                    -85.0,
                     88.029437251523,
                     146.97056274847
                   ]
@@ -7797,9 +7614,9 @@
                   "zmin": 142.72056274847
                 },
                 "center": [
-                  -92.5,
-                  88.02943725152328,
-                  146.97056274847
+                  -92.50000000000001,
+                  88.02943725152302,
+                  146.97056274846972
                 ],
                 "full_circle": true,
                 "is_internal": true,
@@ -7813,7 +7630,251 @@
                 ]
               },
               {
-                "area": 15776.939338775974,
+                "area": 400.55306333267225,
+                "axial_extent_mm": 15.0,
+                "axis": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "axis_end_material": [
+                  false,
+                  true
+                ],
+                "axis_endpoints": [
+                  [
+                    100.0,
+                    121.97056274847,
+                    113.02943725152
+                  ],
+                  [
+                    85.0,
+                    121.97056274847,
+                    113.02943725152
+                  ]
+                ],
+                "axis_key": [
+                  1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "axis_point": [
+                  101.0,
+                  121.97056274847,
+                  113.02943725152
+                ],
+                "bbox": {
+                  "x": 15.0,
+                  "xmax": 100.0,
+                  "xmin": 85.0,
+                  "y": 8.5,
+                  "ymax": 126.22056274847,
+                  "ymin": 117.72056274847,
+                  "z": 8.5,
+                  "zmax": 117.27943725152,
+                  "zmin": 108.77943725152
+                },
+                "center": [
+                  92.50000000000001,
+                  121.97056274847,
+                  113.02943725152028
+                ],
+                "full_circle": true,
+                "is_internal": true,
+                "normal_radial_dot": -1.0,
+                "radius": 4.25,
+                "source_face_count": 1,
+                "surface_center": [
+                  101.0,
+                  121.97056274847,
+                  113.02943725152
+                ]
+              },
+              {
+                "area": 400.55306333267225,
+                "axial_extent_mm": 15.0,
+                "axis": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "axis_end_material": [
+                  false,
+                  true
+                ],
+                "axis_endpoints": [
+                  [
+                    100.0,
+                    121.97056274847,
+                    146.97056274847
+                  ],
+                  [
+                    85.0,
+                    121.97056274847,
+                    146.97056274847
+                  ]
+                ],
+                "axis_key": [
+                  1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "axis_point": [
+                  101.0,
+                  121.97056274847,
+                  146.97056274847
+                ],
+                "bbox": {
+                  "x": 15.0,
+                  "xmax": 100.0,
+                  "xmin": 85.0,
+                  "y": 8.5,
+                  "ymax": 126.22056274847,
+                  "ymin": 117.72056274847,
+                  "z": 8.5,
+                  "zmax": 151.22056274847,
+                  "zmin": 142.72056274847
+                },
+                "center": [
+                  92.50000000000001,
+                  121.97056274847,
+                  146.9705627484703
+                ],
+                "full_circle": true,
+                "is_internal": true,
+                "normal_radial_dot": -1.0,
+                "radius": 4.25,
+                "source_face_count": 1,
+                "surface_center": [
+                  101.0,
+                  121.97056274847,
+                  146.97056274847
+                ]
+              },
+              {
+                "area": 400.55306333267225,
+                "axial_extent_mm": 15.0,
+                "axis": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "axis_end_material": [
+                  false,
+                  true
+                ],
+                "axis_endpoints": [
+                  [
+                    100.0,
+                    88.029437251523,
+                    113.02943725152
+                  ],
+                  [
+                    85.0,
+                    88.029437251523,
+                    113.02943725152
+                  ]
+                ],
+                "axis_key": [
+                  1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "axis_point": [
+                  101.0,
+                  88.029437251523,
+                  113.02943725152
+                ],
+                "bbox": {
+                  "x": 15.0,
+                  "xmax": 100.0,
+                  "xmin": 85.0,
+                  "y": 8.5,
+                  "ymax": 92.279437251523,
+                  "ymin": 83.779437251523,
+                  "z": 8.5,
+                  "zmax": 117.27943725152,
+                  "zmin": 108.77943725152
+                },
+                "center": [
+                  92.50000000000001,
+                  88.02943725152302,
+                  113.02943725152028
+                ],
+                "full_circle": true,
+                "is_internal": true,
+                "normal_radial_dot": -1.0,
+                "radius": 4.25,
+                "source_face_count": 1,
+                "surface_center": [
+                  101.0,
+                  88.029437251523,
+                  113.02943725152
+                ]
+              },
+              {
+                "area": 400.55306333267225,
+                "axial_extent_mm": 15.0,
+                "axis": [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                "axis_end_material": [
+                  false,
+                  true
+                ],
+                "axis_endpoints": [
+                  [
+                    100.0,
+                    88.029437251523,
+                    146.97056274847
+                  ],
+                  [
+                    85.0,
+                    88.029437251523,
+                    146.97056274847
+                  ]
+                ],
+                "axis_key": [
+                  1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "axis_point": [
+                  101.0,
+                  88.029437251523,
+                  146.97056274847
+                ],
+                "bbox": {
+                  "x": 15.0,
+                  "xmax": 100.0,
+                  "xmin": 85.0,
+                  "y": 8.5,
+                  "ymax": 92.279437251523,
+                  "ymin": 83.779437251523,
+                  "z": 8.5,
+                  "zmax": 151.22056274847,
+                  "zmin": 142.72056274847
+                },
+                "center": [
+                  92.50000000000001,
+                  88.02943725152302,
+                  146.9705627484703
+                ],
+                "full_circle": true,
+                "is_internal": true,
+                "normal_radial_dot": -1.0,
+                "radius": 4.25,
+                "source_face_count": 1,
+                "surface_center": [
+                  101.0,
+                  88.029437251523,
+                  146.97056274847
+                ]
+              },
+              {
+                "area": 15776.81726887916,
                 "axial_extent_mm": 120.0,
                 "axis": [
                   1.0,
@@ -7858,12 +7919,12 @@
                   "zmin": 109.0
                 },
                 "center": [
-                  -3.8917845335273427e-08,
-                  104.999999999997,
-                  130.00000035214248
+                  1.7030788574290412e-05,
+                  105.00002690228251,
+                  130.00002278045395
                 ],
                 "full_circle": false,
-                "is_internal": false,
+                "is_internal": true,
                 "normal_radial_dot": -1.0,
                 "radius": 21.0,
                 "source_face_count": 1,
@@ -7871,67 +7932,6 @@
                   -60.0,
                   105.0,
                   130.0
-                ]
-              },
-              {
-                "area": 276.4601535158836,
-                "axial_extent_mm": 4.0,
-                "axis": [
-                  0.0,
-                  0.0,
-                  1.0
-                ],
-                "axis_end_material": [
-                  false,
-                  false
-                ],
-                "axis_endpoints": [
-                  [
-                    0.0,
-                    105.0,
-                    5.0
-                  ],
-                  [
-                    0.0,
-                    105.0,
-                    9.0
-                  ]
-                ],
-                "axis_key": [
-                  0.0,
-                  0.0,
-                  1.0
-                ],
-                "axis_point": [
-                  0.0,
-                  105.0,
-                  4.0
-                ],
-                "bbox": {
-                  "x": 22.0,
-                  "xmax": 11.0,
-                  "xmin": -11.0,
-                  "y": 22.0,
-                  "ymax": 116.0,
-                  "ymin": 94.0,
-                  "z": 4.0,
-                  "zmax": 9.0,
-                  "zmin": 5.0
-                },
-                "center": [
-                  -7.229772336359019e-13,
-                  105.0,
-                  7.0
-                ],
-                "full_circle": true,
-                "is_internal": true,
-                "normal_radial_dot": -1.0,
-                "radius": 11.0,
-                "source_face_count": 1,
-                "surface_center": [
-                  0.0,
-                  105.0,
-                  4.0
                 ]
               },
               {
@@ -7996,68 +7996,7 @@
                 ]
               },
               {
-                "area": 4158.610509065047,
-                "axial_extent_mm": 38.0,
-                "axis": [
-                  1.0,
-                  0.0,
-                  0.0
-                ],
-                "axis_end_material": [
-                  false,
-                  false
-                ],
-                "axis_endpoints": [
-                  [
-                    60.0,
-                    105.0,
-                    130.0
-                  ],
-                  [
-                    98.0,
-                    105.0,
-                    130.0
-                  ]
-                ],
-                "axis_key": [
-                  1.0,
-                  0.0,
-                  0.0
-                ],
-                "axis_point": [
-                  60.0,
-                  105.0,
-                  130.0
-                ],
-                "bbox": {
-                  "x": 38.0,
-                  "xmax": 98.0,
-                  "xmin": 60.0,
-                  "y": 35.0,
-                  "ymax": 122.5,
-                  "ymin": 87.5,
-                  "z": 35.0,
-                  "zmax": 147.5,
-                  "zmin": 112.5
-                },
-                "center": [
-                  78.99526110092874,
-                  104.99999999961044,
-                  129.91737651923836
-                ],
-                "full_circle": false,
-                "is_internal": true,
-                "normal_radial_dot": -1.0,
-                "radius": 17.5,
-                "source_face_count": 1,
-                "surface_center": [
-                  60.0,
-                  105.0,
-                  130.0
-                ]
-              },
-              {
-                "area": 4158.610509065593,
+                "area": 4158.670724450271,
                 "axial_extent_mm": 38.0,
                 "axis": [
                   1.0,
@@ -8086,7 +8025,7 @@
                   0.0
                 ],
                 "axis_point": [
-                  -98.0,
+                  -101.0,
                   105.0,
                   130.0
                 ],
@@ -8102,28 +8041,28 @@
                   "zmin": 112.5
                 },
                 "center": [
-                  -78.99526086780806,
-                  104.99999999961042,
-                  129.91737651923827
+                  -78.99523986542324,
+                  105.00000532602225,
+                  129.91736517360118
                 ],
                 "full_circle": false,
                 "is_internal": true,
-                "normal_radial_dot": -1.0,
+                "normal_radial_dot": -1.0000000000000002,
                 "radius": 17.5,
                 "source_face_count": 1,
                 "surface_center": [
-                  -98.0,
+                  -101.0,
                   105.0,
                   130.0
                 ]
               },
               {
-                "area": 260.58922187440425,
-                "axial_extent_mm": 16.5,
+                "area": 4158.670724450271,
+                "axial_extent_mm": 38.0,
                 "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
+                  1.0,
+                  0.0,
+                  0.0
                 ],
                 "axis_end_material": [
                   false,
@@ -8131,61 +8070,61 @@
                 ],
                 "axis_endpoints": [
                   [
-                    80.0,
+                    60.0,
                     105.0,
-                    164.0
+                    130.0
                   ],
                   [
-                    80.0,
+                    98.0,
                     105.0,
-                    147.5
+                    130.0
                   ]
                 ],
                 "axis_key": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "axis_point": [
+                  59.0,
+                  105.0,
+                  130.0
+                ],
+                "bbox": {
+                  "x": 38.0,
+                  "xmax": 98.0,
+                  "xmin": 60.0,
+                  "y": 35.0,
+                  "ymax": 122.5,
+                  "ymin": 87.5,
+                  "z": 35.0,
+                  "zmax": 147.5,
+                  "zmin": 112.5
+                },
+                "center": [
+                  78.99531119950771,
+                  105.00000532602225,
+                  129.91736517360118
+                ],
+                "full_circle": false,
+                "is_internal": true,
+                "normal_radial_dot": -1.0000000000000002,
+                "radius": 17.5,
+                "source_face_count": 1,
+                "surface_center": [
+                  59.0,
+                  105.0,
+                  130.0
+                ]
+              },
+              {
+                "area": 260.58845288352995,
+                "axial_extent_mm": 16.564795190859996,
+                "axis": [
                   0.0,
                   0.0,
                   1.0
                 ],
-                "axis_point": [
-                  80.0,
-                  105.0,
-                  140.0
-                ],
-                "bbox": {
-                  "x": 5.0,
-                  "xmax": 82.5,
-                  "xmin": 77.5,
-                  "y": 5.0,
-                  "ymax": 107.5,
-                  "ymin": 102.5,
-                  "z": 16.67949192431101,
-                  "zmax": 164.0,
-                  "zmin": 147.320508075689
-                },
-                "center": [
-                  80.00000000676953,
-                  104.99999998295426,
-                  155.70506607012928
-                ],
-                "full_circle": false,
-                "is_internal": true,
-                "normal_radial_dot": -1.0,
-                "radius": 2.5,
-                "source_face_count": 1,
-                "surface_center": [
-                  80.0,
-                  105.0,
-                  140.0
-                ]
-              },
-              {
-                "area": 260.58922187439384,
-                "axial_extent_mm": 16.5,
-                "axis": [
-                  -0.0,
-                  -0.0,
-                  -1.0
-                ],
                 "axis_end_material": [
                   false,
                   false
@@ -8194,12 +8133,12 @@
                   [
                     -80.0,
                     105.0,
-                    164.0
+                    147.43520480914
                   ],
                   [
                     -80.0,
                     105.0,
-                    147.5
+                    164.0
                   ]
                 ],
                 "axis_key": [
@@ -8210,7 +8149,7 @@
                 "axis_point": [
                   -80.0,
                   105.0,
-                  140.0
+                  130.0
                 ],
                 "bbox": {
                   "x": 5.0,
@@ -8219,14 +8158,14 @@
                   "y": 5.0,
                   "ymax": 107.5,
                   "ymin": 102.5,
-                  "z": 16.67949192431101,
+                  "z": 16.679873725337984,
                   "zmax": 164.0,
-                  "zmin": 147.320508075689
+                  "zmin": 147.32012627466202
                 },
                 "center": [
-                  -79.99999999323045,
-                  104.99999998295431,
-                  155.70506607012962
+                  -79.99999819170958,
+                  104.99999903000032,
+                  155.7050905424379
                 ],
                 "full_circle": false,
                 "is_internal": true,
@@ -8236,24 +8175,85 @@
                 "surface_center": [
                   -80.0,
                   105.0,
-                  140.0
+                  130.0
+                ]
+              },
+              {
+                "area": 260.58845288352995,
+                "axial_extent_mm": 16.564795190859996,
+                "axis": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_end_material": [
+                  false,
+                  false
+                ],
+                "axis_endpoints": [
+                  [
+                    80.0,
+                    105.0,
+                    147.43520480914
+                  ],
+                  [
+                    80.0,
+                    105.0,
+                    164.0
+                  ]
+                ],
+                "axis_key": [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "axis_point": [
+                  80.0,
+                  105.0,
+                  130.0
+                ],
+                "bbox": {
+                  "x": 5.0,
+                  "xmax": 82.5,
+                  "xmin": 77.5,
+                  "y": 5.0,
+                  "ymax": 107.5,
+                  "ymin": 102.5,
+                  "z": 16.679873725337984,
+                  "zmax": 164.0,
+                  "zmin": 147.32012627466202
+                },
+                "center": [
+                  80.00000180829042,
+                  104.99999903000032,
+                  155.7050905424379
+                ],
+                "full_circle": false,
+                "is_internal": true,
+                "normal_radial_dot": -1.0,
+                "radius": 2.5,
+                "source_face_count": 1,
+                "surface_center": [
+                  80.0,
+                  105.0,
+                  130.0
                 ]
               }
             ],
             "extension": ".step",
             "fcstd_gui_metadata": null,
-            "file_size": 456665,
+            "file_size": 458701,
             "intrinsic_bbox": {
               "x": 164.0,
               "y": 160.0,
-              "z": 200.0000000000009
+              "z": 200.0
             },
             "is_valid": true,
-            "path": "/Volumes/SP AI 01_16/tmp/osworld-cad-103-ateee6m6/submission.step",
-            "sha256": "25f7d183d3757e0e38b2d49b8ff12a3f9d1a2051a8d443984f4175768e75049f",
+            "path": "/Volumes/SP AI 01_16/tmp/osworld-cad-103-l37e49sm/submission.step",
+            "sha256": "a101ea35247b363bb27773113863ae6ce25c220c14eab0a5d9a72ecc5b86fcbc",
             "solid_count": 1,
             "solid_volumes": [
-              1064930.961980819
+              1064932.153009505
             ],
             "surface_counts": {
               "Cone": 3,
@@ -8262,10 +8262,10 @@
               "Toroid": 4
             },
             "topology": {
-              "edges": 197,
+              "edges": 196,
               "faces": 83,
               "shells": 1,
-              "vertices": 127
+              "vertices": 130
             },
             "toroid_groups": [
               {
@@ -8281,11 +8281,11 @@
             ],
             "toroid_instances": [
               {
-                "area": 460.82537449435927,
+                "area": 460.8253744928977,
                 "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
+                  1.0,
+                  0.0,
+                  0.0
                 ],
                 "axis_point": [
                   -93.0,
@@ -8293,42 +8293,42 @@
                   130.0
                 ],
                 "bbox": {
-                  "x": 3.0,
+                  "x": 5.1299999999999955,
                   "xmax": -90.0,
-                  "xmin": -93.0,
-                  "y": 76.04887599254363,
-                  "ymax": 143.0244379962718,
-                  "ymin": 66.97556200372819,
-                  "z": 55.3385946880058,
-                  "zmax": 147.31415669173398,
-                  "zmin": 91.97556200372819
+                  "xmin": -95.13,
+                  "y": 71.09027092519779,
+                  "ymax": 140.718942609649,
+                  "ymin": 69.6286716844512,
+                  "z": 51.63569412332453,
+                  "zmax": 146.26436580777573,
+                  "zmin": 94.6286716844512
                 },
                 "center": [
-                  -91.1378306998468,
-                  100.40301784591234,
-                  110.91602996082389
+                  -91.1378306998198,
+                  100.40301784616052,
+                  110.91602996048087
                 ],
                 "major_radius": 33.0,
                 "minor_radius": 3.0,
                 "tangent_neighbors": [
                   {
-                    "radius": 30.0,
-                    "shared_edge_length": 108.43049817425792,
-                    "type": "Cylinder"
+                    "radius": 0.0,
+                    "shared_edge_length": 90.91337002568486,
+                    "type": "Plane"
                   },
                   {
-                    "radius": 0.0,
-                    "shared_edge_length": 90.91337002568484,
-                    "type": "Plane"
+                    "radius": 30.0,
+                    "shared_edge_length": 108.43049817425839,
+                    "type": "Cylinder"
                   }
                 ]
               },
               {
-                "area": 460.8253744359426,
+                "area": 460.8253744979555,
                 "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
+                  1.0,
+                  0.0,
+                  0.0
                 ],
                 "axis_point": [
                   93.0,
@@ -8336,42 +8336,42 @@
                   130.0
                 ],
                 "bbox": {
-                  "x": 5.1299999999999955,
-                  "xmax": 95.13,
+                  "x": 3.0,
+                  "xmax": 93.0,
                   "xmin": 90.0,
-                  "y": 71.43788521929798,
-                  "ymax": 140.718942609649,
-                  "ymin": 69.28105739035101,
-                  "z": 51.98330841742421,
-                  "zmax": 146.26436580777522,
-                  "zmin": 94.28105739035101
+                  "y": 75.67882477582421,
+                  "ymax": 143.0244379962718,
+                  "ymin": 67.3456132204476,
+                  "z": 54.96854347128459,
+                  "zmax": 147.3141566917322,
+                  "zmin": 92.3456132204476
                 },
                 "center": [
-                  91.13783069963581,
-                  100.4030178460605,
-                  110.91602996007603
+                  91.13783069983916,
+                  100.40301784591689,
+                  110.91602996083753
                 ],
                 "major_radius": 33.0,
                 "minor_radius": 3.0,
                 "tangent_neighbors": [
                   {
                     "radius": 30.0,
-                    "shared_edge_length": 108.43049817425792,
+                    "shared_edge_length": 108.43049817425839,
                     "type": "Cylinder"
                   },
                   {
                     "radius": 0.0,
-                    "shared_edge_length": 90.91337002568484,
+                    "shared_edge_length": 90.91337002568486,
                     "type": "Plane"
                   }
                 ]
               },
               {
-                "area": 605.3433883609089,
+                "area": 605.3435970459157,
                 "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
+                  1.0,
+                  0.0,
+                  0.0
                 ],
                 "axis_point": [
                   -75.0,
@@ -8379,42 +8379,42 @@
                   130.0
                 ],
                 "bbox": {
-                  "x": 8.549999999999997,
-                  "xmax": -71.45,
+                  "x": 5.0,
+                  "xmax": -75.0,
                   "xmin": -80.0,
-                  "y": 63.13954501705501,
-                  "ymax": 130.25581800682122,
-                  "ymin": 67.1162729897662,
-                  "z": 55.13381195787653,
-                  "zmax": 147.25008494764273,
-                  "zmin": 92.1162729897662
+                  "y": 69.13762217068702,
+                  "ymax": 132.81747954752322,
+                  "ymin": 63.679857376836196,
+                  "z": 60.31987904406543,
+                  "zmax": 148.99973642090163,
+                  "zmin": 88.6798573768362
                 },
                 "center": [
-                  -78.12933613294939,
-                  92.64037585839901,
-                  108.91725179325395
+                  -78.12933666035124,
+                  92.64037528960499,
+                  108.91725278536042
                 ],
                 "major_radius": 35.0,
                 "minor_radius": 5.0,
                 "tangent_neighbors": [
                   {
-                    "radius": 30.0,
-                    "shared_edge_length": 83.19843805721861,
-                    "type": "Cylinder"
+                    "radius": 0.0,
+                    "shared_edge_length": 73.87448828550681,
+                    "type": "Plane"
                   },
                   {
-                    "radius": 0.0,
-                    "shared_edge_length": 73.87448828550683,
-                    "type": "Plane"
+                    "radius": 30.0,
+                    "shared_edge_length": 83.19843805721908,
+                    "type": "Cylinder"
                   }
                 ]
               },
               {
-                "area": 605.3433885272955,
+                "area": 605.3435977729888,
                 "axis": [
-                  -1.0,
-                  -0.0,
-                  -0.0
+                  1.0,
+                  0.0,
+                  0.0
                 ],
                 "axis_point": [
                   75.0,
@@ -8422,38 +8422,38 @@
                   130.0
                 ],
                 "bbox": {
-                  "x": 5.0,
+                  "x": 8.549999999999997,
                   "xmax": 80.0,
-                  "xmin": 75.0,
-                  "y": 69.54369886878486,
-                  "ymax": 132.81747954751307,
-                  "ymin": 63.273780678728215,
-                  "z": 60.72595574217543,
-                  "zmax": 148.99973642090364,
-                  "zmin": 88.27378067872822
+                  "xmin": 71.45,
+                  "y": 62.77086318998822,
+                  "ymax": 130.25581800683042,
+                  "ymin": 67.4849548168422,
+                  "z": 54.76513013079871,
+                  "zmax": 147.25008494764091,
+                  "zmin": 92.4849548168422
                 },
                 "center": [
-                  78.12933613287933,
-                  92.64037586721118,
-                  108.91725179312809
+                  78.12933671876085,
+                  92.64037526940044,
+                  108.91725277753108
                 ],
                 "major_radius": 35.0,
                 "minor_radius": 5.0,
                 "tangent_neighbors": [
                   {
                     "radius": 0.0,
-                    "shared_edge_length": 73.87448828550683,
+                    "shared_edge_length": 73.87448828550681,
                     "type": "Plane"
                   },
                   {
                     "radius": 30.0,
-                    "shared_edge_length": 83.19843805721861,
+                    "shared_edge_length": 83.19843805721908,
                     "type": "Cylinder"
                   }
                 ]
               }
             ],
-            "volume": 1064930.961980819
+            "volume": 1064932.153009505
           },
           "reference": {
             "area": 205353.519914561,
@@ -10861,7 +10861,7 @@
               "z": 200.00000000000023
             },
             "is_valid": true,
-            "path": "/Volumes/SP AI 01_16/tmp/osworld-cad-103-ateee6m6/reference.step",
+            "path": "/Volumes/SP AI 01_16/tmp/osworld-cad-103-l37e49sm/reference.step",
             "sha256": "49b6fe3e737ca1bc9db5245749b20f9841744c14835f220e37bff92439ab53a7",
             "solid_count": 1,
             "solid_volumes": [
@@ -11073,7 +11073,7 @@
               "candidate_bbox_lengths_sorted": [
                 160.0,
                 164.0,
-                200.0000000000009
+                200.0
               ],
               "reference_bbox_lengths_sorted": [
                 160.0,
@@ -11081,7 +11081,7 @@
                 200.00000000000023
               ],
               "volume_score": 1.0,
-              "volume_ratio_raw": 0.9997956910372945,
+              "volume_ratio_raw": 0.9997968092180881,
               "face_count_score": 1.0,
               "face_count_ratio_raw": 1.0,
               "cylinder_count_score": 1.0,
@@ -11096,19 +11096,19 @@
                 1.0,
                 1.0
               ],
-              "candidate_mesh_triangles": 30414,
+              "candidate_mesh_triangles": 30236,
               "candidate_pca_eigenvalues": [
-                3936.2667690526464,
-                3072.740786831226,
-                1256.204198790568
+                3921.397135491554,
+                3126.1552513567026,
+                1276.2499961596257
               ],
               "candidate_sample_count": 20000,
-              "chamfer_mm": 1.6495263653671322,
+              "chamfer_mm": 1.7504163697920485,
               "deflection_mm": 0.8,
-              "hausdorff_max_mm": 6.445900357449478,
-              "hausdorff_p95_mm": 3.128572626481547,
+              "hausdorff_max_mm": 5.842312591447359,
+              "hausdorff_p95_mm": 3.2036364207197927,
               "nn_backend": "scipy.cKDTree",
-              "normal_consistency": 0.9510478125621775,
+              "normal_consistency": 0.9506655022565039,
               "pose_normalization": "centered_principal_axes_sign_search",
               "reference_mesh_triangles": 30462,
               "reference_pca_eigenvalues": [
@@ -11118,13 +11118,13 @@
               ],
               "reference_sample_count": 20000,
               "volume_iou_proxy_score": 1.0,
-              "volume_iou_proxy_raw": 0.9997956910372945,
+              "volume_iou_proxy_raw": 0.9997968092180881,
               "chamfer_score": 1.0,
-              "hausdorff_p95_score": 0.9892856144598711,
-              "normal_score": 0.902095625124355,
-              "normal_consistency_raw": 0.9510478125621775,
+              "hausdorff_p95_score": 0.9830302982733506,
+              "normal_score": 0.9013310045130078,
+              "normal_consistency_raw": 0.9506655022565039,
               "fallback_proxy_score": 1.0,
-              "score": 0.9821000281066146
+              "score": 0.9801087401589564
             },
             "accepted_end_hole_normalization": {
               "area_tolerance_mm2": 0.020219584230658477,
@@ -11167,16 +11167,16 @@
               },
               "trials": [
                 {
-                  "area_error_mm2": 5.9108087710046675,
+                  "area_error_mm2": 6.117293448187411,
                   "sign": 1,
                   "valid": true,
-                  "volume_error_mm3": 20.610093143070117
+                  "volume_error_mm3": 19.545567421708256
                 },
                 {
-                  "area_error_mm2": 5.9108087710046675,
+                  "area_error_mm2": 6.117293448187411,
                   "sign": -1,
                   "valid": true,
-                  "volume_error_mm3": 20.610093143070117
+                  "volume_error_mm3": 19.545567421708256
                 }
               ],
               "volume_tolerance_mm3": 0.10717609321390317
@@ -11186,13 +11186,13 @@
           "feature_count": 9,
           "gate": {
             "solid_count": 1,
-            "volume": 1064930.961980819,
+            "volume": 1064932.153009505,
             "solid_volumes": [
-              1064930.961980819
+              1064932.153009505
             ],
-            "volume_ratio_to_reference": 0.9997956910372945
+            "volume_ratio_to_reference": 0.9997968092180881
           },
-          "uncapped_score": 0.9910500140533073,
+          "uncapped_score": 0.9900543700794782,
           "score_caps": [],
           "unsupported_or_manual_checks": [
             {
@@ -11224,10 +11224,10 @@
         },
         "warnings": [],
         "evaluation_error": null,
-        "submission_sha256": "25f7d183d3757e0e38b2d49b8ff12a3f9d1a2051a8d443984f4175768e75049f",
+        "submission_sha256": "a101ea35247b363bb27773113863ae6ce25c220c14eab0a5d9a72ecc5b86fcbc",
         "evaluation_execution": "host_frozen_step"
       },
-      "evaluated_at": 1798451957.735425
+      "evaluated_at": 1798489795.2462919
     },
     {
       "benchmark": "osworld-v2.1",
