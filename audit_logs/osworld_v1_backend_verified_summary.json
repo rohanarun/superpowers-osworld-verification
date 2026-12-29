@@ -4,10 +4,10 @@
   "mode": "public_runner_cloudflare_https_backend",
   "prompt_version": "v7",
   "evaluated_tasks": 361,
-  "score_sum": 331.710488,
-  "mean_pct": 91.89,
+  "score_sum": 332.710488,
+  "mean_pct": 92.16,
   "error_count": 0,
-  "updated_at": "2026-12-28T19:21:09Z",
+  "updated_at": "2026-12-29T16:14:56Z",
   "domain_breakdown": {
     "chrome": {
       "count": 46,
@@ -46,8 +46,8 @@
     },
     "thunderbird": {
       "count": 15,
-      "score_sum": 14.0,
-      "mean_pct": 93.33
+      "score_sum": 15.0,
+      "mean_pct": 100.0
     },
     "vlc": {
       "count": 17,
@@ -89,7 +89,7 @@
       "steps": 12,
       "action_count": 11,
       "terminal_action": "DONE",
-      "evaluated_at": 1798484833.044071
+      "evaluated_at": 1798560067.7192059
     },
     {
       "benchmark": "osworld-v1",
@@ -406,10 +406,10 @@
       "domain": "chrome",
       "task_id": "b4f95342-463e-4179-8c3f-193cd7241fb2",
       "score": 0.0,
-      "steps": 11,
-      "action_count": 9,
+      "steps": 10,
+      "action_count": 8,
       "terminal_action": "DONE",
-      "evaluated_at": 1798485017.2972941
+      "evaluated_at": 1798560311.304655
     },
     {
       "benchmark": "osworld-v1",
@@ -448,8 +448,8 @@
       "score": 0.0,
       "steps": 30,
       "action_count": 29,
-      "terminal_action": "FAIL",
-      "evaluated_at": 1798485546.174377
+      "terminal_action": "DONE",
+      "evaluated_at": 1798560870.51683
     },
     {
       "benchmark": "osworld-v1",
@@ -1516,10 +1516,10 @@
       "domain": "libreoffice_impress",
       "task_id": "9cf05d24-6bd9-4dae-8967-f67d88f5d38a",
       "score": 0.0,
-      "steps": 8,
-      "action_count": 7,
+      "steps": 6,
+      "action_count": 5,
       "terminal_action": "DONE",
-      "evaluated_at": 1798409909.174058
+      "evaluated_at": 1798558310.688674
     },
     {
       "benchmark": "osworld-v1",
@@ -1596,10 +1596,10 @@
       "domain": "libreoffice_impress",
       "task_id": "af2d657a-e6b3-4c6a-9f67-9e3ed015974c",
       "score": 0.0,
-      "steps": 6,
-      "action_count": 5,
+      "steps": 9,
+      "action_count": 8,
       "terminal_action": "FAIL",
-      "evaluated_at": 1798410191.399201
+      "evaluated_at": 1798558476.979757
     },
     {
       "benchmark": "osworld-v1",
@@ -1616,10 +1616,10 @@
       "domain": "libreoffice_impress",
       "task_id": "0a211154-fda0-48d0-9274-eaac4ce5486d",
       "score": 0.0,
-      "steps": 13,
-      "action_count": 12,
+      "steps": 11,
+      "action_count": 10,
       "terminal_action": "DONE",
-      "evaluated_at": 1798410245.032136
+      "evaluated_at": 1798558688.859512
     },
     {
       "benchmark": "osworld-v1",
@@ -2016,10 +2016,10 @@
       "domain": "multi_apps",
       "task_id": "58565672-7bfe-48ab-b828-db349231de6b",
       "score": 0.0,
-      "steps": 14,
-      "action_count": 13,
+      "steps": 12,
+      "action_count": 11,
       "terminal_action": "DONE",
-      "evaluated_at": 1798413115.287436
+      "evaluated_at": 1798559460.0806882
     },
     {
       "benchmark": "osworld-v1",
@@ -2889,7 +2889,7 @@
       "steps": 5,
       "action_count": 4,
       "terminal_action": "FAIL",
-      "evaluated_at": 1798416281.708085
+      "evaluated_at": 1798558800.15617
     },
     {
       "benchmark": "osworld-v1",
@@ -3016,10 +3016,10 @@
       "domain": "os",
       "task_id": "13584542-872b-42d8-b299-866967b5c3ef",
       "score": 0.0,
-      "steps": 7,
-      "action_count": 6,
+      "steps": 6,
+      "action_count": 5,
       "terminal_action": "DONE",
-      "evaluated_at": 1798419642.9351711
+      "evaluated_at": 1798558914.365778
     },
     {
       "benchmark": "osworld-v1",
@@ -3245,11 +3245,11 @@
       "benchmark": "osworld-v1",
       "domain": "thunderbird",
       "task_id": "10a730d5-d414-4b40-b479-684bed1ae522",
-      "score": 0.0,
-      "steps": 18,
-      "action_count": 17,
-      "terminal_action": "FAIL",
-      "evaluated_at": 1798417801.680854
+      "score": 1.0,
+      "steps": 28,
+      "action_count": 27,
+      "terminal_action": "DONE",
+      "evaluated_at": 1798558874.206544
     },
     {
       "benchmark": "osworld-v1",

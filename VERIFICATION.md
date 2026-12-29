@@ -208,7 +208,7 @@ To verify exact parity before independent evaluation, we executed both full benc
 
 | Benchmark | Evaluated Tasks | Partial / Mean Score | Strict / Binary Score | Errors | Complete Trajectory Archive |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **OSWorld v1** (`test_nogdrive.json`) | **361 / 361** | **91.89%** (`331.71 / 361`) | — | **0** | `trajectories/osworld_v1_trajectories.jsonl.gz` |
+| **OSWorld v1** (`test_nogdrive.json`) | **361 / 361** | **92.16%** (`332.71 / 361`) | — | **0** | `trajectories/osworld_v1_trajectories.jsonl.gz` |
 | **OSWorld 2.1** (`103 / 108` executable tasks) | **103 / 103** | **85.42%** (`87.99 / 103`) | **57.28%** (`59 / 103`) | **0** | `trajectories/osworld_v21_trajectories.jsonl.gz` |
 
 - Summary JSONs: `audit_logs/osworld_v1_backend_verified_summary.json` and `audit_logs/osworld_v21_backend_verified_summary.json`.
