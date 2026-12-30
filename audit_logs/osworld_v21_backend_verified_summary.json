@@ -4,12 +4,12 @@
   "mode": "public_runner_cloudflare_https_backend",
   "prompt_version": "v11",
   "evaluated_tasks": 103,
-  "score_sum": 88.645687,
-  "partial_pct": 86.06,
+  "score_sum": 88.738977,
+  "partial_pct": 86.15,
   "strict_pass_count": 60,
   "strict_pct": 58.25,
   "error_count": 0,
-  "updated_at": "2026-12-30T08:38:23Z",
+  "updated_at": "2026-12-30T14:02:50Z",
   "results": [
     {
       "benchmark": "osworld-v2.1",
@@ -76,12 +76,12 @@
       "task_id": "006",
       "score": 0.8888888888888888,
       "strict_pass": false,
-      "steps": 26,
-      "action_count": 25,
+      "steps": 32,
+      "action_count": 31,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798401576.2173738
+      "evaluated_at": 1798636785.666822
     },
     {
       "benchmark": "osworld-v2.1",
@@ -1126,14 +1126,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "074",
-      "score": 0.9175,
+      "score": 0.9415,
       "strict_pass": false,
-      "steps": 38,
-      "action_count": 37,
+      "steps": 46,
+      "action_count": 45,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798440767.731631
+      "evaluated_at": 1798637299.287173
     },
     {
       "benchmark": "osworld-v2.1",
@@ -1186,14 +1186,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "080",
-      "score": 0.9165141579731743,
+      "score": 0.9854999999999999,
       "strict_pass": false,
-      "steps": 31,
-      "action_count": 30,
+      "steps": 40,
+      "action_count": 39,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798427769.07429
+      "evaluated_at": 1798638407.68996
     },
     {
       "benchmark": "osworld-v2.1",
@@ -4658,7 +4658,7 @@
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798452713.5265322
+      "evaluated_at": 1798638035.272717
     },
     {
       "benchmark": "osworld-v2.1",
@@ -4687,14 +4687,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "096",
-      "score": 0.8701159760551049,
+      "score": 0.8704197898883305,
       "strict_pass": false,
-      "steps": 49,
-      "action_count": 48,
+      "steps": 41,
+      "action_count": 40,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798454133.189793
+      "evaluated_at": 1798639352.894185
     },
     {
       "benchmark": "osworld-v2.1",
