@@ -4,12 +4,12 @@
   "mode": "public_runner_cloudflare_https_backend",
   "prompt_version": "v11",
   "evaluated_tasks": 103,
-  "score_sum": 88.367354,
-  "partial_pct": 85.79,
+  "score_sum": 88.645687,
+  "partial_pct": 86.06,
   "strict_pass_count": 60,
   "strict_pct": 58.25,
   "error_count": 0,
-  "updated_at": "2026-12-30T07:10:00Z",
+  "updated_at": "2026-12-30T08:38:23Z",
   "results": [
     {
       "benchmark": "osworld-v2.1",
@@ -222,14 +222,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "014",
-      "score": 0.7400000000000001,
+      "score": 0.9000000000000001,
       "strict_pass": false,
-      "steps": 32,
-      "action_count": 31,
+      "steps": 37,
+      "action_count": 35,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798406004.026732
+      "evaluated_at": 1798615706.366005
     },
     {
       "benchmark": "osworld-v2.1",
@@ -842,12 +842,12 @@
       "task_id": "051",
       "score": 0.8,
       "strict_pass": false,
-      "steps": 28,
-      "action_count": 24,
+      "steps": 25,
+      "action_count": 23,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798438981.904832
+      "evaluated_at": 1798616957.7111402
     },
     {
       "benchmark": "osworld-v2.1",
@@ -1174,14 +1174,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "079",
-      "score": 0.7949999999999999,
+      "score": 0.895,
       "strict_pass": false,
-      "steps": 70,
-      "action_count": 69,
+      "steps": 64,
+      "action_count": 62,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798452635.763086
+      "evaluated_at": 1798619592.054751
     },
     {
       "benchmark": "osworld-v2.1",
@@ -4615,14 +4615,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "090",
-      "score": 0.815,
+      "score": 0.8333333333333333,
       "strict_pass": false,
-      "steps": 46,
-      "action_count": 45,
+      "steps": 61,
+      "action_count": 60,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798451213.260948
+      "evaluated_at": 1798619886.864285
     },
     {
       "benchmark": "osworld-v2.1",
