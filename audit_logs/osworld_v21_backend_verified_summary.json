@@ -4,12 +4,12 @@
   "mode": "public_runner_cloudflare_https_backend",
   "prompt_version": "v13",
   "evaluated_tasks": 103,
-  "score_sum": 90.738977,
-  "partial_pct": 88.1,
+  "score_sum": 90.870874,
+  "partial_pct": 88.22,
   "strict_pass_count": 62,
   "strict_pct": 60.19,
   "error_count": 0,
-  "updated_at": "2026-12-31T07:45:04Z",
+  "updated_at": "2026-12-31T09:43:56Z",
   "results": [
     {
       "benchmark": "osworld-v2.1",
@@ -481,12 +481,12 @@
       "task_id": "031",
       "score": 0.7142857142857143,
       "strict_pass": false,
-      "steps": 45,
-      "action_count": 44,
+      "steps": 35,
+      "action_count": 34,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798647681.9126139
+      "evaluated_at": 1798704992.782433
     },
     {
       "benchmark": "osworld-v2.1",
@@ -579,12 +579,12 @@
       "task_id": "037",
       "score": 0.8,
       "strict_pass": false,
-      "steps": 24,
-      "action_count": 23,
+      "steps": 25,
+      "action_count": 24,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798472472.21509
+      "evaluated_at": 1798704202.082091
     },
     {
       "benchmark": "osworld-v2.1",
@@ -842,12 +842,12 @@
       "task_id": "051",
       "score": 0.8,
       "strict_pass": false,
-      "steps": 25,
-      "action_count": 23,
+      "steps": 21,
+      "action_count": 18,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798616957.7111402
+      "evaluated_at": 1798705015.0801501
     },
     {
       "benchmark": "osworld-v2.1",
@@ -4803,12 +4803,12 @@
       "task_id": "102",
       "score": 0.8,
       "strict_pass": false,
-      "steps": 47,
-      "action_count": 46,
+      "steps": 37,
+      "action_count": 36,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798648723.210082
+      "evaluated_at": 1798705093.166216
     },
     {
       "benchmark": "osworld-v2.1",
@@ -15596,14 +15596,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "108",
-      "score": 0.805603,
+      "score": 0.9375,
       "strict_pass": false,
-      "steps": 120,
-      "action_count": 119,
+      "steps": 77,
+      "action_count": 76,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": {
-        "score": 0.805603,
+        "score": 0.9375,
         "partial_scores": {
           "files_present": {
             "score": 1.0,
@@ -15613,7 +15613,7 @@
               "archive_fetched": true,
               "archive_valid": true,
               "unsafe_members": [],
-              "project_root": "/Volumes/SP AI 01_16/tmp/task_108_project_vea3uqs4",
+              "project_root": "/Volumes/SP AI 01_16/tmp/task_108_project_x1ogmjs7",
               "required_files": {
                 "ProDoc_STM-easyedapro.kicad_sym": true,
                 "ProDoc_STM32HandTerminal.kicad_pcb": true,
@@ -15947,7 +15947,7 @@
             }
           },
           "pcb_footprint_restoration": {
-            "score": 0.25,
+            "score": 0.75,
             "weight": 0.25,
             "description": "The removed PCB footprints have valid placement, package geometry, and normalized pad-net assignments.",
             "details": {
@@ -15980,26 +15980,26 @@
               },
               "C64": {
                 "present": true,
-                "component_score": 0.0,
+                "component_score": 1.0,
                 "expected_position": [
                   150.386,
                   105.527
                 ],
                 "observed_position": [
-                  144.95,
-                  119.8
+                  150.397,
+                  105.527
                 ],
-                "dx_mm": -5.436000000000007,
-                "dy_mm": 14.272999999999996,
+                "dx_mm": 0.01099999999999568,
+                "dy_mm": 0.0,
                 "position_tolerance_mm": 2.0,
-                "position_ok": false,
+                "position_ok": true,
                 "expected_rotation": 0.0,
-                "observed_rotation": -90.0,
-                "rotation_delta_deg": 90.0,
+                "observed_rotation": 0.0,
+                "rotation_delta_deg": 0.0,
                 "rotation_tolerance_deg": 0.5,
                 "rotation_equivalent_180": false,
-                "rotation_ok": false,
-                "placement_gate": false,
+                "rotation_ok": true,
+                "placement_gate": true,
                 "footprint_id": true,
                 "layer": true,
                 "pad_count": true,
@@ -16013,10 +16013,10 @@
                   122.291
                 ],
                 "observed_position": [
-                  149.116,
+                  148.99,
                   122.291
                 ],
-                "dx_mm": 0.12700000000000955,
+                "dx_mm": 0.0010000000000047748,
                 "dy_mm": 0.0,
                 "position_tolerance_mm": 2.0,
                 "position_ok": true,
@@ -16034,26 +16034,26 @@
               },
               "C71": {
                 "present": true,
-                "component_score": 0.0,
+                "component_score": 1.0,
                 "expected_position": [
                   143.909,
                   120.132
                 ],
                 "observed_position": [
-                  143.2,
-                  119.5
+                  143.706,
+                  120.13
                 ],
-                "dx_mm": -0.7090000000000032,
-                "dy_mm": -0.632000000000005,
+                "dx_mm": -0.20300000000000296,
+                "dy_mm": -0.0020000000000095497,
                 "position_tolerance_mm": 2.0,
                 "position_ok": true,
                 "expected_rotation": 0.0,
-                "observed_rotation": -90.0,
-                "rotation_delta_deg": 90.0,
+                "observed_rotation": 0.0,
+                "rotation_delta_deg": 0.0,
                 "rotation_tolerance_deg": 0.5,
                 "rotation_equivalent_180": false,
-                "rotation_ok": false,
-                "placement_gate": false,
+                "rotation_ok": true,
+                "placement_gate": true,
                 "footprint_id": true,
                 "layer": true,
                 "pad_count": true,
@@ -16062,7 +16062,7 @@
             }
           },
           "routed_local_connectivity": {
-            "score": 0.9827586206896551,
+            "score": 1.0,
             "weight": 0.4,
             "description": "Each target net reaches its required endpoint through layer-aware track/via copper without a detected local short.",
             "details": {
@@ -16230,12 +16230,12 @@
                   ],
                   "external_pad_count": 163,
                   "pad_nets_match": true,
-                  "all_target_pads_connected": false,
-                  "required_endpoint_connected": false,
-                  "explicit_route_connected": false,
+                  "all_target_pads_connected": true,
+                  "required_endpoint_connected": true,
+                  "explicit_route_connected": true,
                   "explicit_route_terminated": true,
                   "short_detected": false,
-                  "pass": false
+                  "pass": true
                 },
                 "HDP_EN": {
                   "target_pads": [
@@ -17066,7 +17066,7 @@
           }
         }
       },
-      "evaluated_at": 1798507974.419251
+      "evaluated_at": 1798710211.332722
     }
   ]
 }
