@@ -209,7 +209,7 @@ To verify exact parity before independent evaluation, we executed both full benc
 | Benchmark | Evaluated Tasks | Partial / Mean Score | Strict / Binary Score | Errors | Complete Trajectory Archive |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | **OSWorld v1** (`test_nogdrive.json`) | **361 / 361** | **92.16%** (`332.71 / 361`) | — | **0** | `trajectories/osworld_v1_trajectories.jsonl.gz` |
-| **OSWorld 2.1** (`103 / 108` executable tasks) | **103 / 103** | **87.22%** (`89.84 / 103`) | **59.22%** (`61 / 103`) | **0** | `trajectories/osworld_v21_trajectories.jsonl.gz` |
+| **OSWorld 2.1** (`103 / 108` executable tasks) | **103 / 103** | **88.10%** (`90.74 / 103`) | **60.19%** (`62 / 103`) | **0** | `trajectories/osworld_v21_trajectories.jsonl.gz` |
 
 - Summary JSONs: `audit_logs/osworld_v1_backend_verified_summary.json` and `audit_logs/osworld_v21_backend_verified_summary.json`.
 - Both archives include every step's action, Guest Bash `stdout`/`stderr`/exit code feedback, and (for OSWorld 2.1 HITL tasks) `ask_user` / `user_reply` turns from `UserSimulator`.

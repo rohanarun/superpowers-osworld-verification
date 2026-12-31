@@ -4,12 +4,12 @@
   "mode": "public_runner_cloudflare_https_backend",
   "prompt_version": "v13",
   "evaluated_tasks": 103,
-  "score_sum": 89.838977,
-  "partial_pct": 87.22,
-  "strict_pass_count": 61,
-  "strict_pct": 59.22,
+  "score_sum": 90.738977,
+  "partial_pct": 88.1,
+  "strict_pass_count": 62,
+  "strict_pct": 60.19,
   "error_count": 0,
-  "updated_at": "2026-12-31T01:18:33Z",
+  "updated_at": "2026-12-31T07:45:04Z",
   "results": [
     {
       "benchmark": "osworld-v2.1",
@@ -467,14 +467,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "030",
-      "score": 0.2,
-      "strict_pass": false,
-      "steps": 140,
-      "action_count": 139,
+      "score": 1.0,
+      "strict_pass": true,
+      "steps": 121,
+      "action_count": 120,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798520302.998225
+      "evaluated_at": 1798699178.372583
     },
     {
       "benchmark": "osworld-v2.1",
@@ -900,14 +900,14 @@
     {
       "benchmark": "osworld-v2.1",
       "task_id": "058",
-      "score": 0.0,
+      "score": 0.1,
       "strict_pass": false,
-      "steps": 88,
-      "action_count": 84,
+      "steps": 87,
+      "action_count": 86,
       "has_user_simulator": false,
       "terminal_action": "DONE",
       "eval_details": null,
-      "evaluated_at": 1798499527.601409
+      "evaluated_at": 1798703074.486212
     },
     {
       "benchmark": "osworld-v2.1",
